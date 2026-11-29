@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-22T10:26:32.053536+00:00",
-  "coins": 122,
+  "generated_at": "2026-11-29T11:08:08.454633+00:00",
+  "coins": 121,
   "days": 365,
   "test_days": 90,
-  "candles": 132107,
+  "candles": 129543,
   "default": {
     "params": {
       "trend_min": 55,
@@ -16,32 +16,32 @@
       "btc_filter": false
     },
     "train": {
-      "trades": 3118,
+      "trades": 3158,
       "win_rate": 24,
-      "avg_r": -0.091,
-      "total_r": -284.2,
-      "profit_factor": 0.6,
-      "max_drawdown_r": 316.0,
-      "target1_rate": 7,
-      "avg_days": 0.8
+      "avg_r": -0.097,
+      "total_r": -307.4,
+      "profit_factor": 0.57,
+      "max_drawdown_r": 314.7,
+      "target1_rate": 6,
+      "avg_days": 0.7
     },
     "test": {
-      "trades": 2718,
-      "win_rate": 24,
-      "avg_r": -0.107,
-      "total_r": -292.1,
-      "profit_factor": 0.54,
-      "max_drawdown_r": 292.1,
+      "trades": 2509,
+      "win_rate": 25,
+      "avg_r": -0.1,
+      "total_r": -249.8,
+      "profit_factor": 0.56,
+      "max_drawdown_r": 250.3,
       "target1_rate": 7,
       "avg_days": 0.7
     },
     "small_coins": {
-      "trades": 4468,
+      "trades": 4341,
       "win_rate": 24,
-      "avg_r": -0.099,
-      "total_r": -442.1,
-      "profit_factor": 0.56,
-      "max_drawdown_r": 457.3,
+      "avg_r": -0.088,
+      "total_r": -382.8,
+      "profit_factor": 0.58,
+      "max_drawdown_r": 383.5,
       "target1_rate": 6,
       "avg_days": 0.7
     }
@@ -59,32 +59,32 @@
         "btc_filter": true
       },
       "train": {
-        "trades": 335,
+        "trades": 371,
         "win_rate": 43,
-        "avg_r": 0.015,
-        "total_r": 5.1,
-        "profit_factor": 1.03,
-        "max_drawdown_r": 48.8,
-        "target1_rate": 30,
+        "avg_r": 0.039,
+        "total_r": 14.3,
+        "profit_factor": 1.07,
+        "max_drawdown_r": 49.6,
+        "target1_rate": 31,
         "avg_days": 6.5
       },
       "test": {
-        "trades": 410,
-        "win_rate": 37,
-        "avg_r": -0.15,
-        "total_r": -61.6,
-        "profit_factor": 0.77,
-        "max_drawdown_r": 63.1,
-        "target1_rate": 26,
-        "avg_days": 5.4
+        "trades": 350,
+        "win_rate": 35,
+        "avg_r": -0.202,
+        "total_r": -70.8,
+        "profit_factor": 0.69,
+        "max_drawdown_r": 70.8,
+        "target1_rate": 25,
+        "avg_days": 5.5
       },
       "small_coins": {
-        "trades": 569,
+        "trades": 552,
         "win_rate": 40,
-        "avg_r": -0.056,
-        "total_r": -32.1,
-        "profit_factor": 0.9,
-        "max_drawdown_r": 51.5,
+        "avg_r": -0.036,
+        "total_r": -19.9,
+        "profit_factor": 0.94,
+        "max_drawdown_r": 65.5,
         "target1_rate": 28,
         "avg_days": 6.0
       }
@@ -101,33 +101,33 @@
         "btc_filter": true
       },
       "train": {
-        "trades": 335,
+        "trades": 371,
         "win_rate": 43,
-        "avg_r": 0.015,
-        "total_r": 5.1,
-        "profit_factor": 1.03,
-        "max_drawdown_r": 48.8,
-        "target1_rate": 30,
+        "avg_r": 0.039,
+        "total_r": 14.3,
+        "profit_factor": 1.07,
+        "max_drawdown_r": 49.6,
+        "target1_rate": 31,
         "avg_days": 6.5
       },
       "test": {
-        "trades": 411,
-        "win_rate": 37,
-        "avg_r": -0.148,
-        "total_r": -60.7,
-        "profit_factor": 0.77,
-        "max_drawdown_r": 62.3,
-        "target1_rate": 27,
-        "avg_days": 5.4
+        "trades": 351,
+        "win_rate": 35,
+        "avg_r": -0.199,
+        "total_r": -69.9,
+        "profit_factor": 0.7,
+        "max_drawdown_r": 69.9,
+        "target1_rate": 26,
+        "avg_days": 5.5
       },
       "small_coins": {
-        "trades": 570,
+        "trades": 553,
         "win_rate": 40,
-        "avg_r": -0.055,
-        "total_r": -31.2,
-        "profit_factor": 0.91,
-        "max_drawdown_r": 50.6,
-        "target1_rate": 28,
+        "avg_r": -0.034,
+        "total_r": -19.0,
+        "profit_factor": 0.94,
+        "max_drawdown_r": 64.6,
+        "target1_rate": 29,
         "avg_days": 6.0
       }
     },
@@ -140,37 +140,37 @@
         "tp1_r": 3.0,
         "tp2_r": 6.0,
         "exit_on_ema20": false,
-        "btc_filter": false
+        "btc_filter": true
       },
       "train": {
-        "trades": 501,
-        "win_rate": 40,
-        "avg_r": -0.003,
-        "total_r": -1.7,
-        "profit_factor": 0.99,
-        "max_drawdown_r": 72.1,
-        "target1_rate": 23,
-        "avg_days": 6.2
+        "trades": 366,
+        "win_rate": 41,
+        "avg_r": 0.026,
+        "total_r": 9.6,
+        "profit_factor": 1.05,
+        "max_drawdown_r": 48.7,
+        "target1_rate": 24,
+        "avg_days": 6.6
       },
       "test": {
-        "trades": 494,
+        "trades": 347,
         "win_rate": 33,
-        "avg_r": -0.239,
-        "total_r": -117.8,
-        "profit_factor": 0.66,
-        "max_drawdown_r": 119.3,
-        "target1_rate": 19,
-        "avg_days": 5.3
+        "avg_r": -0.189,
+        "total_r": -65.5,
+        "profit_factor": 0.72,
+        "max_drawdown_r": 65.8,
+        "target1_rate": 18,
+        "avg_days": 5.6
       },
       "small_coins": {
-        "trades": 764,
-        "win_rate": 37,
-        "avg_r": -0.105,
-        "total_r": -80.0,
-        "profit_factor": 0.84,
-        "max_drawdown_r": 91.0,
-        "target1_rate": 21,
-        "avg_days": 5.8
+        "trades": 549,
+        "win_rate": 38,
+        "avg_r": -0.04,
+        "total_r": -22.0,
+        "profit_factor": 0.93,
+        "max_drawdown_r": 68.2,
+        "target1_rate": 22,
+        "avg_days": 6.2
       }
     },
     {
@@ -182,37 +182,37 @@
         "tp1_r": 3.0,
         "tp2_r": 6.0,
         "exit_on_ema20": false,
-        "btc_filter": false
+        "btc_filter": true
       },
       "train": {
-        "trades": 501,
-        "win_rate": 40,
-        "avg_r": -0.003,
-        "total_r": -1.7,
-        "profit_factor": 0.99,
-        "max_drawdown_r": 72.1,
-        "target1_rate": 23,
-        "avg_days": 6.2
+        "trades": 366,
+        "win_rate": 41,
+        "avg_r": 0.026,
+        "total_r": 9.6,
+        "profit_factor": 1.05,
+        "max_drawdown_r": 48.7,
+        "target1_rate": 24,
+        "avg_days": 6.6
       },
       "test": {
-        "trades": 494,
+        "trades": 348,
         "win_rate": 33,
-        "avg_r": -0.239,
-        "total_r": -117.8,
-        "profit_factor": 0.66,
-        "max_drawdown_r": 119.3,
-        "target1_rate": 19,
-        "avg_days": 5.3
+        "avg_r": -0.184,
+        "total_r": -64.2,
+        "profit_factor": 0.73,
+        "max_drawdown_r": 64.5,
+        "target1_rate": 18,
+        "avg_days": 5.6
       },
       "small_coins": {
-        "trades": 764,
-        "win_rate": 37,
-        "avg_r": -0.105,
-        "total_r": -80.0,
-        "profit_factor": 0.84,
-        "max_drawdown_r": 91.0,
-        "target1_rate": 21,
-        "avg_days": 5.8
+        "trades": 550,
+        "win_rate": 38,
+        "avg_r": -0.038,
+        "total_r": -20.7,
+        "profit_factor": 0.94,
+        "max_drawdown_r": 66.9,
+        "target1_rate": 22,
+        "avg_days": 6.2
       }
     },
     {
@@ -220,41 +220,41 @@
         "trend_min": 75,
         "rsi_max": 65,
         "stretch_atr": 1.0,
-        "stop_atr": 3.5,
-        "tp1_r": 1.5,
-        "tp2_r": 3.0,
+        "stop_atr": 1.5,
+        "tp1_r": 3.0,
+        "tp2_r": 6.0,
         "exit_on_ema20": false,
         "btc_filter": true
       },
       "train": {
-        "trades": 340,
-        "win_rate": 44,
-        "avg_r": -0.007,
-        "total_r": -2.5,
-        "profit_factor": 0.99,
-        "max_drawdown_r": 47.0,
-        "target1_rate": 37,
-        "avg_days": 6.2
+        "trades": 389,
+        "win_rate": 41,
+        "avg_r": 0.02,
+        "total_r": 7.7,
+        "profit_factor": 1.03,
+        "max_drawdown_r": 51.4,
+        "target1_rate": 32,
+        "avg_days": 5.7
       },
       "test": {
-        "trades": 431,
-        "win_rate": 40,
-        "avg_r": -0.168,
-        "total_r": -72.4,
-        "profit_factor": 0.73,
-        "max_drawdown_r": 72.4,
-        "target1_rate": 32,
-        "avg_days": 5.1
+        "trades": 362,
+        "win_rate": 34,
+        "avg_r": -0.199,
+        "total_r": -72.1,
+        "profit_factor": 0.72,
+        "max_drawdown_r": 80.7,
+        "target1_rate": 25,
+        "avg_days": 4.8
       },
       "small_coins": {
-        "trades": 589,
-        "win_rate": 42,
-        "avg_r": -0.076,
-        "total_r": -45.0,
-        "profit_factor": 0.87,
-        "max_drawdown_r": 55.2,
-        "target1_rate": 35,
-        "avg_days": 5.6
+        "trades": 581,
+        "win_rate": 38,
+        "avg_r": -0.056,
+        "total_r": -32.7,
+        "profit_factor": 0.91,
+        "max_drawdown_r": 72.7,
+        "target1_rate": 29,
+        "avg_days": 5.2
       }
     }
   ],
@@ -283,36 +283,36 @@
         "btc_filter": true
       },
       "train": {
-        "trades": 335,
+        "trades": 371,
         "win_rate": 43,
-        "avg_r": 0.015,
-        "total_r": 5.1,
-        "profit_factor": 1.03,
-        "max_drawdown_r": 48.8,
-        "target1_rate": 30,
+        "avg_r": 0.039,
+        "total_r": 14.3,
+        "profit_factor": 1.07,
+        "max_drawdown_r": 49.6,
+        "target1_rate": 31,
         "avg_days": 6.5
       },
       "test": {
-        "trades": 410,
-        "win_rate": 37,
-        "avg_r": -0.15,
-        "total_r": -61.6,
-        "profit_factor": 0.77,
-        "max_drawdown_r": 63.1,
-        "target1_rate": 26,
-        "avg_days": 5.4
+        "trades": 350,
+        "win_rate": 35,
+        "avg_r": -0.202,
+        "total_r": -70.8,
+        "profit_factor": 0.69,
+        "max_drawdown_r": 70.8,
+        "target1_rate": 25,
+        "avg_days": 5.5
       },
       "small_coins": {
-        "trades": 569,
+        "trades": 552,
         "win_rate": 40,
-        "avg_r": -0.056,
-        "total_r": -32.1,
-        "profit_factor": 0.9,
-        "max_drawdown_r": 51.5,
+        "avg_r": -0.036,
+        "total_r": -19.9,
+        "profit_factor": 0.94,
+        "max_drawdown_r": 65.5,
         "target1_rate": 28,
         "avg_days": 6.0
       }
     }
   },
-  "seconds": 136
+  "seconds": 133
 }
