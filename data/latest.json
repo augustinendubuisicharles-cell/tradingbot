@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:43:48.947240+00:00",
+  "generated_at": "2026-12-10T02:53:03.609753+00:00",
   "exchange": "bitget",
   "lookback_hours": 24,
   "fear_greed": {
@@ -7,39 +7,52 @@
     "label": "Extreme Fear"
   },
   "trending": [
-    "SHRUB",
     "BTC",
-    "CASHCAT",
     "STRN",
     "PENGU",
-    "SOL",
+    "HYPE",
     "VVV",
     "ZEC",
+    "SOL",
+    "NEAR",
+    "PONS",
+    "SUI",
+    "ENA",
     "IOTX",
     "ETH",
-    "STRK",
-    "SUI",
-    "HYPE",
-    "FET",
-    "ENA"
+    "XMR",
+    "LINK"
   ],
   "market_mood": {
-    "score": 0.131,
-    "adjusted": 0.123,
-    "mentions": 72,
-    "bullish_pct": 26,
+    "score": 0.164,
+    "adjusted": 0.154,
+    "mentions": 76,
+    "bullish_pct": 24,
     "bearish_pct": 12,
     "top_posts": [
+      {
+        "source": "telegram",
+        "author": "gorilla_crypto",
+        "text": "#FIGHT is next 100x.",
+        "ts": "2026-12-10T00:36:55+00:00",
+        "url": "https://t.me/gorilla_crypto/80249",
+        "engagement": 787.0,
+        "source_weight": 1.5,
+        "sentiment": 0.718,
+        "weight": 4.832,
+        "coins": [],
+        "read_by": "ai"
+      },
       {
         "source": "telegram",
         "author": "gorilla_crypto",
         "text": "Bearish news today but price didn\u2019t go down, but also go up. This explained one thing: bears r dead. No sellers left.",
         "ts": "2026-12-09T13:18:10+00:00",
         "url": "https://t.me/gorilla_crypto/80246",
-        "engagement": 2630.0,
+        "engagement": 3260.0,
         "source_weight": 1.5,
         "sentiment": 0.918,
-        "weight": 4.207,
+        "weight": 2.831,
         "coins": [],
         "read_by": "ai"
       },
@@ -49,10 +62,10 @@
         "text": "#ZEC wave 5 will be aggressive",
         "ts": "2026-12-09T07:31:49+00:00",
         "url": "https://t.me/gorilla_crypto/80243",
-        "engagement": 3250.0,
+        "engagement": 3630.0,
         "source_weight": 1.5,
         "sentiment": -0.762,
-        "weight": 3.065,
+        "weight": 2.045,
         "coins": [],
         "read_by": "ai"
       },
@@ -62,10 +75,10 @@
         "text": "\ud83d\udea8 JUST IN: Bitcoin surges back above $50,000. More than $250,000,000,000 worth of crypto shorts liquidated in the past 24 hours.",
         "ts": "2026-12-09T14:49:30+00:00",
         "url": "https://t.me/Cryptoinnercycles/10630",
-        "engagement": 115.0,
+        "engagement": 148.0,
         "source_weight": 1.0,
         "sentiment": 0.841,
-        "weight": 2.296,
+        "weight": 1.56,
         "coins": [
           "BTC"
         ],
@@ -77,10 +90,10 @@
         "text": "\ud83d\udcb0 Bitcoin is consolidating right now before its next move towards $50K. As long as $46K holds, the current bullish trend remains intact. \ud83d\ude80",
         "ts": "2026-12-09T04:15:08+00:00",
         "url": "https://t.me/gorilla_crypto/80239",
-        "engagement": 3360.0,
+        "engagement": 3650.0,
         "source_weight": 1.5,
         "sentiment": 0.753,
-        "weight": 2.543,
+        "weight": 1.693,
         "coins": [
           "BTC"
         ],
@@ -92,10 +105,10 @@
         "text": "what was the last time you saw a 500-700% candle ? TAIKO IRYS AKE Now check #ZETA",
         "ts": "2026-12-09T03:37:08+00:00",
         "url": "https://t.me/gorilla_crypto/80238",
-        "engagement": 3180.0,
+        "engagement": 3370.0,
         "source_weight": 1.5,
         "sentiment": 0.741,
-        "weight": 2.441,
+        "weight": 1.622,
         "coins": [],
         "read_by": "ai"
       },
@@ -105,10 +118,10 @@
         "text": "$ETHUSDT looks bullish after that breakout of Falling wedge pattern which is bullish pattern. So now from here after successful breakout We could see a pump, so track it.",
         "ts": "2026-12-09T13:25:01+00:00",
         "url": "https://t.me/TheAnalystCrypto/4182",
-        "engagement": 90.0,
+        "engagement": 112.0,
         "source_weight": 1.0,
         "sentiment": 0.777,
-        "weight": 2.062,
+        "weight": 1.396,
         "coins": [
           "ETH"
         ],
@@ -120,10 +133,10 @@
         "text": "$RSRUSDT looks bullish after that breakout of Ascending Triangle\u00a0 pattern which is bullish pattern. So now from here after successful breakout We could see a pump, so track it.",
         "ts": "2026-12-09T10:02:18+00:00",
         "url": "https://t.me/TheAnalystCrypto/4181",
-        "engagement": 123.0,
+        "engagement": 142.0,
         "source_weight": 1.0,
         "sentiment": 0.73,
-        "weight": 1.754,
+        "weight": 1.178,
         "coins": [],
         "read_by": "ai"
       },
@@ -136,8 +149,36 @@
         "engagement": 0.0,
         "source_weight": 1.0,
         "sentiment": -0.978,
-        "weight": 1.109,
+        "weight": 0.733,
         "coins": [],
+        "read_by": "ai"
+      },
+      {
+        "source": "news",
+        "author": "Cointelegraph.com News",
+        "text": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019. Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+        "ts": "2026-12-10T01:03:24+00:00",
+        "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "engagement": 0.0,
+        "source_weight": 1.0,
+        "sentiment": 0.655,
+        "weight": 1.08,
+        "coins": [],
+        "read_by": "ai"
+      },
+      {
+        "source": "news",
+        "author": "Decrypt",
+        "text": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade. The Ethereum Foundation wants to accelerate its Hegot\u00e1 upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network\u2019s under",
+        "ts": "2026-12-09T20:46:04+00:00",
+        "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+        "engagement": 0.0,
+        "source_weight": 1.0,
+        "sentiment": 0.814,
+        "weight": 0.843,
+        "coins": [
+          "ETH"
+        ],
         "read_by": "ai"
       },
       {
@@ -149,50 +190,7 @@
         "engagement": 0.0,
         "source_weight": 1.0,
         "sentiment": -0.837,
-        "weight": 1.15,
-        "coins": [],
-        "read_by": "ai"
-      },
-      {
-        "source": "news",
-        "author": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "text": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board. ",
-        "ts": "2026-12-09T17:23:14+00:00",
-        "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-        "engagement": 0.0,
-        "source_weight": 1.0,
-        "sentiment": 0.763,
-        "weight": 1.048,
-        "coins": [
-          "SOL"
-        ],
-        "read_by": "ai"
-      },
-      {
-        "source": "news",
-        "author": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "text": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases. ",
-        "ts": "2026-12-09T13:02:02+00:00",
-        "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-        "engagement": 0.0,
-        "source_weight": 1.0,
-        "sentiment": -0.963,
-        "weight": 0.815,
-        "coins": [
-          "BTC"
-        ],
-        "read_by": "ai"
-      },
-      {
-        "source": "news",
-        "author": "Cointelegraph.com News",
-        "text": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook. The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-        "ts": "2026-12-09T19:05:45+00:00",
-        "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "engagement": 0.0,
-        "source_weight": 1.0,
-        "sentiment": 0.672,
-        "weight": 1.157,
+        "weight": 0.761,
         "coins": [],
         "read_by": "ai"
       }
@@ -201,22 +199,22 @@
   "coins": [
     {
       "coin": "BTC",
-      "price": 49905.61,
-      "change_24h": 4.724,
-      "volume_24h": 403059202.245208,
-      "rsi": 57.8,
-      "atr": 1593.8661148071517,
-      "atr_pct": 3.19,
-      "ema20": 48096.299731781226,
-      "funding_rate": -8.5e-05,
-      "open_interest": 37894.79089999986,
-      "oi_change_pct": 2.13,
+      "price": 48845.97,
+      "change_24h": 3.452,
+      "volume_24h": 483514511.184467,
+      "rsi": 51.5,
+      "atr": 1589.129289691455,
+      "atr_pct": 3.25,
+      "ema20": 48368.92969976864,
+      "funding_rate": 5.4e-05,
+      "open_interest": 38280.27179999986,
+      "oi_change_pct": 1.02,
       "sentiment": {
-        "score": 0.082,
-        "adjusted": 0.07,
-        "mentions": 31,
-        "bullish_pct": 16,
-        "bearish_pct": 13,
+        "score": 0.071,
+        "adjusted": 0.06,
+        "mentions": 27,
+        "bullish_pct": 15,
+        "bearish_pct": 15,
         "top_posts": [
           {
             "source": "telegram",
@@ -224,10 +222,10 @@
             "text": "\ud83d\udea8 JUST IN: Bitcoin surges back above $50,000. More than $250,000,000,000 worth of crypto shorts liquidated in the past 24 hours.",
             "ts": "2026-12-09T14:49:30+00:00",
             "url": "https://t.me/Cryptoinnercycles/10630",
-            "engagement": 115.0,
+            "engagement": 148.0,
             "source_weight": 1.0,
             "sentiment": 0.841,
-            "weight": 2.296,
+            "weight": 1.56,
             "coins": [
               "BTC"
             ],
@@ -239,10 +237,10 @@
             "text": "\ud83d\udcb0 Bitcoin is consolidating right now before its next move towards $50K. As long as $46K holds, the current bullish trend remains intact. \ud83d\ude80",
             "ts": "2026-12-09T04:15:08+00:00",
             "url": "https://t.me/gorilla_crypto/80239",
-            "engagement": 3360.0,
+            "engagement": 3650.0,
             "source_weight": 1.5,
             "sentiment": 0.753,
-            "weight": 2.543,
+            "weight": 1.693,
             "coins": [
               "BTC"
             ],
@@ -251,13 +249,13 @@
           {
             "source": "news",
             "author": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-            "text": "Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases. ",
+            "text": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases. ",
             "ts": "2026-12-09T13:02:02+00:00",
             "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
             "engagement": 0.0,
             "source_weight": 1.0,
-            "sentiment": -0.963,
-            "weight": 0.815,
+            "sentiment": -0.976,
+            "weight": 0.539,
             "coins": [
               "BTC"
             ],
@@ -268,11 +266,11 @@
       "components": {
         "trend": 0.0,
         "momentum": 100,
-        "sentiment": 53.5,
+        "sentiment": 53.0,
         "positioning": 60,
-        "risk": 62.4
+        "risk": 61.0
       },
-      "score": 43.7,
+      "score": 43.4,
       "label": "Weak",
       "trend_notes": [],
       "eligible": true,
@@ -280,21 +278,21 @@
     },
     {
       "coin": "ETH",
-      "price": 1488.48,
-      "change_24h": 3.467,
-      "volume_24h": 243894576.4725,
-      "rsi": 53.8,
-      "atr": 47.79344607324124,
-      "atr_pct": 3.21,
-      "ema20": 1455.9887668571055,
-      "funding_rate": 4.8e-05,
-      "open_interest": 684196.7400000014,
-      "oi_change_pct": -5.11,
+      "price": 1480.84,
+      "change_24h": 4.298,
+      "volume_24h": 284306626.9106,
+      "rsi": 52.1,
+      "atr": 47.20307357841232,
+      "atr_pct": 3.19,
+      "ema20": 1463.4600477344072,
+      "funding_rate": -3.8e-05,
+      "open_interest": 686286.9400000016,
+      "oi_change_pct": 0.31,
       "sentiment": {
-        "score": 0.516,
-        "adjusted": 0.281,
-        "mentions": 6,
-        "bullish_pct": 67,
+        "score": 0.571,
+        "adjusted": 0.333,
+        "mentions": 7,
+        "bullish_pct": 71,
         "bearish_pct": 0,
         "top_posts": [
           {
@@ -303,10 +301,25 @@
             "text": "$ETHUSDT looks bullish after that breakout of Falling wedge pattern which is bullish pattern. So now from here after successful breakout We could see a pump, so track it.",
             "ts": "2026-12-09T13:25:01+00:00",
             "url": "https://t.me/TheAnalystCrypto/4182",
-            "engagement": 90.0,
+            "engagement": 112.0,
             "source_weight": 1.0,
             "sentiment": 0.777,
-            "weight": 2.062,
+            "weight": 1.396,
+            "coins": [
+              "ETH"
+            ],
+            "read_by": "ai"
+          },
+          {
+            "source": "news",
+            "author": "Decrypt",
+            "text": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade. The Ethereum Foundation wants to accelerate its Hegot\u00e1 upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network\u2019s under",
+            "ts": "2026-12-09T20:46:04+00:00",
+            "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+            "engagement": 0.0,
+            "source_weight": 1.0,
+            "sentiment": 0.814,
+            "weight": 0.843,
             "coins": [
               "ETH"
             ],
@@ -321,22 +334,7 @@
             "engagement": 0.0,
             "source_weight": 1.0,
             "sentiment": 0.796,
-            "weight": 0.644,
-            "coins": [
-              "ETH"
-            ],
-            "read_by": "ai"
-          },
-          {
-            "source": "news",
-            "author": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-            "text": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks. ",
-            "ts": "2026-12-09T07:22:00+00:00",
-            "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
-            "engagement": 0.0,
-            "source_weight": 1.0,
-            "sentiment": 0.771,
-            "weight": 0.588,
+            "weight": 0.426,
             "coins": [
               "ETH"
             ],
@@ -347,11 +345,11 @@
       "components": {
         "trend": 0.0,
         "momentum": 100,
-        "sentiment": 64.0,
+        "sentiment": 66.7,
         "positioning": 60,
-        "risk": 62.0
+        "risk": 62.5
       },
-      "score": 46.3,
+      "score": 47.0,
       "label": "Neutral",
       "trend_notes": [],
       "eligible": true,
@@ -359,23 +357,38 @@
     },
     {
       "coin": "SOL",
-      "price": 61.42,
-      "change_24h": 1.807,
-      "volume_24h": 90658859.6777,
-      "rsi": 51.0,
-      "atr": 1.9070977036991594,
-      "atr_pct": 3.11,
-      "ema20": 60.720271284709746,
-      "funding_rate": -0.00011,
-      "open_interest": 4070613.000000023,
-      "oi_change_pct": 0.82,
+      "price": 61.02,
+      "change_24h": 2.883,
+      "volume_24h": 96488084.686,
+      "rsi": 49.2,
+      "atr": 1.9160689492839738,
+      "atr_pct": 3.14,
+      "ema20": 60.91037864357995,
+      "funding_rate": 3.9e-05,
+      "open_interest": 4044778.1000000252,
+      "oi_change_pct": -0.63,
       "sentiment": {
-        "score": 0.528,
-        "adjusted": 0.151,
-        "mentions": 2,
-        "bullish_pct": 50,
+        "score": 0.615,
+        "adjusted": 0.231,
+        "mentions": 3,
+        "bullish_pct": 67,
         "bearish_pct": 0,
         "top_posts": [
+          {
+            "source": "news",
+            "author": "Decrypt",
+            "text": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad. The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+            "ts": "2026-12-09T19:46:03+00:00",
+            "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+            "engagement": 0.0,
+            "source_weight": 1.0,
+            "sentiment": 0.725,
+            "weight": 0.796,
+            "coins": [
+              "SOL"
+            ],
+            "read_by": "ai"
+          },
           {
             "source": "news",
             "author": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
@@ -385,7 +398,7 @@
             "engagement": 0.0,
             "source_weight": 1.0,
             "sentiment": 0.763,
-            "weight": 1.048,
+            "weight": 0.693,
             "coins": [
               "SOL"
             ],
@@ -400,7 +413,7 @@
             "engagement": 0.0,
             "source_weight": 1.0,
             "sentiment": 0.0,
-            "weight": 0.466,
+            "weight": 0.308,
             "coins": [
               "SOL"
             ],
@@ -410,29 +423,29 @@
       },
       "components": {
         "trend": 0.0,
-        "momentum": 100,
-        "sentiment": 57.5,
-        "positioning": 75,
-        "risk": 64.3
+        "momentum": 70,
+        "sentiment": 61.5,
+        "positioning": 60,
+        "risk": 63.6
       },
-      "score": 46.5,
-      "label": "Neutral",
+      "score": 41.4,
+      "label": "Weak",
       "trend_notes": [],
       "eligible": true,
       "suggestion": null
     },
     {
       "coin": "XRP",
-      "price": 0.8023,
-      "change_24h": 0.665,
-      "volume_24h": 18286890.2547,
-      "rsi": 51.5,
-      "atr": 0.023524115581337955,
-      "atr_pct": 2.93,
-      "ema20": 0.7942758196038834,
-      "funding_rate": -3e-05,
-      "open_interest": 153491858.0,
-      "oi_change_pct": 0.52,
+      "price": 0.8075,
+      "change_24h": 2.696,
+      "volume_24h": 22614184.0575,
+      "rsi": 52.9,
+      "atr": 0.022921814221785197,
+      "atr_pct": 2.84,
+      "ema20": 0.7976119413076789,
+      "funding_rate": -1e-06,
+      "open_interest": 151636856.0,
+      "oi_change_pct": -1.21,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -449,7 +462,7 @@
             "engagement": 0.0,
             "source_weight": 1.0,
             "sentiment": 0.0,
-            "weight": 0.614,
+            "weight": 0.406,
             "coins": [
               "XRP"
             ],
@@ -464,7 +477,7 @@
             "engagement": 0.0,
             "source_weight": 1.0,
             "sentiment": 0.0,
-            "weight": 1.182,
+            "weight": 0.782,
             "coins": [
               "XRP"
             ],
@@ -477,26 +490,26 @@
         "momentum": 100,
         "sentiment": 50.0,
         "positioning": 60,
-        "risk": 68.2
+        "risk": 70.3
       },
-      "score": 43.7,
+      "score": 44.0,
       "label": "Weak",
       "trend_notes": [],
-      "eligible": false,
+      "eligible": true,
       "suggestion": null
     },
     {
       "coin": "BNB",
-      "price": 453.18,
-      "change_24h": 1.17,
-      "volume_24h": 3028237.3579,
-      "rsi": 46.9,
-      "atr": 12.466197697197469,
-      "atr_pct": 2.75,
-      "ema20": 453.7584671433491,
-      "funding_rate": 3.5e-05,
-      "open_interest": 84646.11000000006,
-      "oi_change_pct": 0.26,
+      "price": 450.32,
+      "change_24h": 1.59,
+      "volume_24h": 3431548.149,
+      "rsi": 45.3,
+      "atr": 12.304272521728166,
+      "atr_pct": 2.73,
+      "ema20": 453.95888342697504,
+      "funding_rate": 7.5e-05,
+      "open_interest": 86802.59000000007,
+      "oi_change_pct": 2.55,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -510,9 +523,9 @@
         "momentum": 70,
         "sentiment": 50.0,
         "positioning": 60,
-        "risk": 72.2
+        "risk": 72.6
       },
-      "score": 39.8,
+      "score": 39.9,
       "label": "Weak",
       "trend_notes": [],
       "eligible": false,
@@ -520,16 +533,16 @@
     },
     {
       "coin": "DOGE",
-      "price": 0.0486,
-      "change_24h": -1.079,
-      "volume_24h": 7642141.4487,
-      "rsi": 46.5,
-      "atr": 0.0015512671901735109,
-      "atr_pct": 3.19,
-      "ema20": 0.04898573878147414,
-      "funding_rate": 4.5e-05,
-      "open_interest": 962695340.0,
-      "oi_change_pct": 0.96,
+      "price": 0.0485,
+      "change_24h": 0.727,
+      "volume_24h": 8360304.8913,
+      "rsi": 46.2,
+      "atr": 0.0015327253094823683,
+      "atr_pct": 3.16,
+      "ema20": 0.04898990451260079,
+      "funding_rate": 3.1e-05,
+      "open_interest": 959015036.0,
+      "oi_change_pct": -0.38,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -543,9 +556,9 @@
         "momentum": 70,
         "sentiment": 50.0,
         "positioning": 60,
-        "risk": 62.4
+        "risk": 63.1
       },
-      "score": 38.4,
+      "score": 38.5,
       "label": "Weak",
       "trend_notes": [],
       "eligible": false,
@@ -553,16 +566,16 @@
     },
     {
       "coin": "ADA",
-      "price": 0.1293,
-      "change_24h": 0.0,
-      "volume_24h": 3729135.471,
-      "rsi": 49.1,
-      "atr": 0.003618538623701241,
-      "atr_pct": 2.8,
-      "ema20": 0.12911758897567646,
-      "funding_rate": -7e-06,
-      "open_interest": 164633188.0,
-      "oi_change_pct": -2.54,
+      "price": 0.1294,
+      "change_24h": 1.89,
+      "volume_24h": 3599533.446,
+      "rsi": 49.0,
+      "atr": 0.003546597047090942,
+      "atr_pct": 2.74,
+      "ema20": 0.12932761494186892,
+      "funding_rate": -2.1e-05,
+      "open_interest": 163527536.0,
+      "oi_change_pct": -0.67,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -576,9 +589,9 @@
         "momentum": 70,
         "sentiment": 50.0,
         "positioning": 60,
-        "risk": 71.1
+        "risk": 72.4
       },
-      "score": 39.7,
+      "score": 39.9,
       "label": "Weak",
       "trend_notes": [],
       "eligible": false,
@@ -586,49 +599,16 @@
     },
     {
       "coin": "AVAX",
-      "price": 5.739,
-      "change_24h": 0.227,
-      "volume_24h": 627425.016,
-      "rsi": 50.3,
-      "atr": 0.1686415146030114,
-      "atr_pct": 2.94,
-      "ema20": 5.7086676465688795,
-      "funding_rate": -9.2e-05,
-      "open_interest": 2469883.7,
-      "oi_change_pct": 1.66,
-      "sentiment": {
-        "score": 0.0,
-        "adjusted": 0.0,
-        "mentions": 0,
-        "bullish_pct": null,
-        "bearish_pct": null,
-        "top_posts": []
-      },
-      "components": {
-        "trend": 0.0,
-        "momentum": 100,
-        "sentiment": 50.0,
-        "positioning": 60,
-        "risk": 68.0
-      },
-      "score": 43.7,
-      "label": "Weak",
-      "trend_notes": [],
-      "eligible": false,
-      "suggestion": null
-    },
-    {
-      "coin": "LINK",
-      "price": 7.344,
-      "change_24h": -0.609,
-      "volume_24h": 1502092.3381,
-      "rsi": 43.5,
-      "atr": 0.23934959648075446,
-      "atr_pct": 3.26,
-      "ema20": 7.461165971639416,
-      "funding_rate": 2.1e-05,
-      "open_interest": 3379897.0,
-      "oi_change_pct": -0.61,
+      "price": 5.717,
+      "change_24h": 1.617,
+      "volume_24h": 749516.3771,
+      "rsi": 49.1,
+      "atr": 0.16424702359941037,
+      "atr_pct": 2.87,
+      "ema20": 5.717150569334688,
+      "funding_rate": -2.6e-05,
+      "open_interest": 2469692.1000000006,
+      "oi_change_pct": -0.01,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -642,25 +622,25 @@
         "momentum": 70,
         "sentiment": 50.0,
         "positioning": 60,
-        "risk": 60.9
+        "risk": 69.5
       },
-      "score": 38.1,
+      "score": 39.4,
       "label": "Weak",
       "trend_notes": [],
       "eligible": false,
       "suggestion": null
     },
     {
-      "coin": "SUI",
-      "price": 0.5895,
-      "change_24h": -0.607,
-      "volume_24h": 6124490.92,
-      "rsi": 47.9,
-      "atr": 0.019182876117716397,
+      "coin": "LINK",
+      "price": 7.442,
+      "change_24h": 3.519,
+      "volume_24h": 1394475.6176,
+      "rsi": 46.8,
+      "atr": 0.24218919064672453,
       "atr_pct": 3.25,
-      "ema20": 0.5915930064244421,
-      "funding_rate": 8.2e-05,
-      "open_interest": 46823452.70000002,
+      "ema20": 7.470569185827392,
+      "funding_rate": 3e-05,
+      "open_interest": 3368153.0,
       "oi_change_pct": -0.35,
       "sentiment": {
         "score": 0.0,
@@ -684,17 +664,50 @@
       "suggestion": null
     },
     {
+      "coin": "SUI",
+      "price": 0.5946,
+      "change_24h": 1.745,
+      "volume_24h": 6230629.65,
+      "rsi": 50.0,
+      "atr": 0.01877043948134501,
+      "atr_pct": 3.16,
+      "ema20": 0.5929579075173702,
+      "funding_rate": 4.9e-05,
+      "open_interest": 46296262.10000002,
+      "oi_change_pct": -1.13,
+      "sentiment": {
+        "score": 0.0,
+        "adjusted": 0.0,
+        "mentions": 0,
+        "bullish_pct": null,
+        "bearish_pct": null,
+        "top_posts": []
+      },
+      "components": {
+        "trend": 0.0,
+        "momentum": 70,
+        "sentiment": 50.0,
+        "positioning": 60,
+        "risk": 63.2
+      },
+      "score": 38.5,
+      "label": "Weak",
+      "trend_notes": [],
+      "eligible": false,
+      "suggestion": null
+    },
+    {
       "coin": "DOT",
-      "price": 0.52974,
-      "change_24h": -0.612,
-      "volume_24h": 533505.9014,
-      "rsi": 47.1,
-      "atr": 0.016479076121185408,
-      "atr_pct": 3.11,
-      "ema20": 0.5298134772348153,
-      "funding_rate": -0.000262,
-      "open_interest": 17861632.0,
-      "oi_change_pct": 1.47,
+      "price": 0.53898,
+      "change_24h": 4.08,
+      "volume_24h": 582047.9859,
+      "rsi": 51.5,
+      "atr": 0.016042060369809527,
+      "atr_pct": 2.98,
+      "ema20": 0.5316562650780718,
+      "funding_rate": -5.7e-05,
+      "open_interest": 17704424.0,
+      "oi_change_pct": -0.88,
       "sentiment": {
         "score": 0.0,
         "adjusted": 0.0,
@@ -708,10 +721,10 @@
             "text": "#DOT Market Analysis DOT is at 0.537 on the daily, bouncing after a capitulation candle wicked into the descending support line from the February lows near 0.465. That line also caught the June and July lows, and buyers stepped in right on it again. Price is now grinding higher i",
             "ts": "2026-12-09T18:46:15+00:00",
             "url": "https://t.me/BitcoinBullets/17427",
-            "engagement": 1680.0,
+            "engagement": 3540.0,
             "source_weight": 1.5,
             "sentiment": 0.0,
-            "weight": 5.562,
+            "weight": 3.907,
             "coins": [
               "BTC",
               "DOT"
@@ -722,12 +735,12 @@
       },
       "components": {
         "trend": 0.0,
-        "momentum": 70,
+        "momentum": 100,
         "sentiment": 50.0,
-        "positioning": 75,
-        "risk": 64.2
+        "positioning": 60,
+        "risk": 67.2
       },
-      "score": 40.1,
+      "score": 43.6,
       "label": "Weak",
       "trend_notes": [],
       "eligible": false,
@@ -740,15 +753,15 @@
     "telegram:learn2tradectypto": "ok (1 posts)",
     "telegram:BitcoinBullets": "ok (2 posts)",
     "telegram:theanalystcrypto": "ok (2 posts)",
-    "telegram:cryptoinnercycles": "ok (4 posts)",
+    "telegram:cryptoinnercycles": "ok (5 posts)",
     "reddit:CryptoCurrency": "failed: HTTPError",
     "reddit:CryptoMarkets": "failed: HTTPError",
     "reddit:Bitcoin": "failed: HTTPError",
     "reddit:ethtrader": "failed: HTTPError",
     "news:https://www.coindesk.com/arc/outboundfeeds/rss/": "ok (25 posts)",
-    "news:https://cointelegraph.com/rss": "ok (21 posts)",
+    "news:https://cointelegraph.com/rss": "ok (23 posts)",
     "news:https://decrypt.co/feed": "ok (14 posts)",
-    "ai post reading": "ok (80 posts read by CryptoBERT)",
+    "ai post reading": "ok (83 posts read by CryptoBERT)",
     "exchange": "ok (11 markets); not listed: TON",
     "trend signals": "buys paused: the weekly re-test shows the rule has stopped working (2-year Sharpe -0.11)",
     "altcoin portion": "ok (20 coins checked, 0 held)",
@@ -761,14 +774,13 @@
         "target": 0.0,
         "votes_on": 0,
         "votes": 8,
-        "close": 47328.38,
-        "as_of": "2026-12-08",
-        "volatility": 0.5460133822522723,
+        "close": 50433.88,
+        "as_of": "2026-12-09",
+        "volatility": 0.563144191580299,
         "next_trim": null,
         "full_exit": null,
-        "next_add": 60011.05,
+        "next_add": 59707.27,
         "spark": [
-          76573.03,
           77224.52,
           77280.14,
           76840.01,
@@ -857,21 +869,21 @@
           43086.12,
           46426.01,
           47429.72,
-          47328.38
+          47328.38,
+          50433.88
         ]
       },
       "ETH": {
         "target": 0.0,
         "votes_on": 0,
         "votes": 8,
-        "close": 1429.5,
-        "as_of": "2026-12-08",
-        "volatility": 0.5751837787388745,
+        "close": 1509.95,
+        "as_of": "2026-12-09",
+        "volatility": 0.5883354187169111,
         "next_trim": null,
         "full_exit": null,
         "next_add": 1665.49,
         "spark": [
-          2438.07,
           2516.6,
           2525.95,
           2477.03,
@@ -960,7 +972,8 @@
           1329.75,
           1431.98,
           1443.22,
-          1429.5
+          1429.5,
+          1509.95
         ]
       }
     },
@@ -969,7 +982,7 @@
       "total": -3.6,
       "max_dd": -3.6,
       "drawdown": -3.6,
-      "days": 62,
+      "days": 63,
       "start": "2026-10-07"
     },
     "tested": {
@@ -1089,13 +1102,12 @@
         "SOL": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 59.71,
+          "close": 62.36,
           "full_exit": null,
           "next_trim": null,
           "next_add": 72.54,
-          "sma20": 67.9265,
+          "sma20": 67.3875,
           "spark": [
-            98.68,
             102.47,
             101.77,
             99.3,
@@ -1184,20 +1196,20 @@
             56.62,
             61.2,
             59.15,
-            59.71
+            59.71,
+            62.36
           ],
           "target": 0.0
         },
         "XRP": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.7893,
+          "close": 0.8153,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.9473,
-          "sma20": 0.889785,
+          "sma20": 0.8825350000000001,
           "spark": [
-            1.3345,
             1.3564,
             1.3664,
             1.341,
@@ -1286,20 +1298,20 @@
             0.7379,
             0.7698,
             0.7874,
-            0.7893
+            0.7893,
+            0.8153
           ],
           "target": 0.0
         },
         "ZEC": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 770.34,
+          "close": 795.38,
           "full_exit": null,
           "next_trim": null,
           "next_add": 943.44,
-          "sma20": 793.2995,
+          "sma20": 788.3305,
           "spark": [
-            1080.08,
             1165.24,
             1123.45,
             1062.44,
@@ -1388,20 +1400,20 @@
             828.11,
             817.93,
             740.71,
-            770.34
+            770.34,
+            795.38
           ],
           "target": 0.0
         },
         "DOGE": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.04855,
+          "close": 0.04939,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.05931,
-          "sma20": 0.054474999999999996,
+          "sma20": 0.0540335,
           "spark": [
-            0.08291,
             0.08431,
             0.08485,
             0.0824,
@@ -1490,20 +1502,20 @@
             0.04457,
             0.04906,
             0.04858,
-            0.04855
+            0.04855,
+            0.04939
           ],
           "target": 0.0
         },
         "NEAR": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 2.94,
+          "close": 2.809,
           "full_exit": null,
           "next_trim": null,
           "next_add": 3.49,
-          "sma20": 3.01595,
+          "sma20": 2.9959499999999997,
           "spark": [
-            2.443,
             2.367,
             2.372,
             2.3,
@@ -1592,20 +1604,20 @@
             2.819,
             2.884,
             2.93,
-            2.94
+            2.94,
+            2.809
           ],
           "target": 0.0
         },
         "ENA": {
-          "raw": 0.01611119771899669,
+          "raw": 0.016038095565276266,
           "votes_on": 2,
-          "close": 0.10981,
-          "full_exit": 0.0994505,
+          "close": 0.10028,
+          "full_exit": 0.099222,
           "next_trim": null,
-          "next_add": 0.1533,
-          "sma20": 0.0994505,
+          "next_add": 0.15012,
+          "sma20": 0.099222,
           "spark": [
-            0.14287,
             0.14038,
             0.14241,
             0.13609,
@@ -1694,20 +1706,20 @@
             0.08855,
             0.09185,
             0.08825,
-            0.10981
+            0.10981,
+            0.10028
           ],
           "target": 0.0
         },
         "SUI": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.5919,
+          "close": 0.6004,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.6702,
-          "sma20": 0.64227,
+          "sma20": 0.6367499999999999,
           "spark": [
-            0.7279,
             0.7256,
             0.7253,
             0.7024,
@@ -1796,20 +1808,20 @@
             0.5615,
             0.5873,
             0.5891,
-            0.5919
+            0.5919,
+            0.6004
           ],
           "target": 0.0
         },
         "TRX": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.26938,
+          "close": 0.27179,
           "full_exit": null,
           "next_trim": null,
-          "next_add": 0.29838,
-          "sma20": 0.291282,
+          "next_add": 0.29304,
+          "sma20": 0.2893475,
           "spark": [
-            0.34003,
             0.3386,
             0.33981,
             0.33829,
@@ -1898,20 +1910,20 @@
             0.2551,
             0.2641,
             0.26599,
-            0.26938
+            0.26938,
+            0.27179
           ],
           "target": 0.0
         },
         "PEPE": {
-          "raw": 0.009756509544779145,
+          "raw": 0.009848964059136598,
           "votes_on": 1,
-          "close": 3.7e-06,
-          "full_exit": 3.4276e-06,
+          "close": 3.665e-06,
+          "full_exit": 3.4252000000000003e-06,
           "next_trim": null,
-          "next_add": 3.713e-06,
-          "sma20": 3.4276e-06,
+          "next_add": 3.7e-06,
+          "sma20": 3.4252000000000003e-06,
           "spark": [
-            3.231e-06,
             3.305e-06,
             3.424e-06,
             3.362e-06,
@@ -2000,20 +2012,20 @@
             3.015e-06,
             3.512e-06,
             3.592e-06,
-            3.7e-06
+            3.7e-06,
+            3.665e-06
           ],
           "target": 0.0
         },
         "BNB": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 446.83,
+          "close": 458.22,
           "full_exit": null,
           "next_trim": null,
           "next_add": 566.06,
-          "sma20": 525.7925,
+          "sma20": 519.6915,
           "spark": [
-            708.6,
             726.8,
             727.8,
             716.5,
@@ -2102,20 +2114,20 @@
             425.15,
             459.3,
             450.33,
-            446.83
+            446.83,
+            458.22
           ],
           "target": 0.0
         },
         "ADA": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.1277,
+          "close": 0.1307,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.1484,
-          "sma20": 0.141,
+          "sma20": 0.13994,
           "spark": [
-            0.2046,
             0.2063,
             0.2074,
             0.2036,
@@ -2204,20 +2216,20 @@
             0.1222,
             0.1289,
             0.1293,
-            0.1277
+            0.1277,
+            0.1307
           ],
           "target": 0.0
         },
         "PUMP": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.002373,
+          "close": 0.002506,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.002888,
-          "sma20": 0.0025293,
+          "sma20": 0.0025222,
           "spark": [
-            0.003656,
             0.003591,
             0.00378,
             0.003473,
@@ -2306,20 +2318,20 @@
             0.002207,
             0.002369,
             0.002327,
-            0.002373
+            0.002373,
+            0.002506
           ],
           "target": 0.0
         },
         "WLD": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.2052,
+          "close": 0.2098,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.2469,
-          "sma20": 0.22981,
+          "sma20": 0.22763499999999998,
           "spark": [
-            0.3957,
             0.4001,
             0.3994,
             0.3788,
@@ -2408,20 +2420,20 @@
             0.1935,
             0.2055,
             0.2019,
-            0.2052
+            0.2052,
+            0.2098
           ],
           "target": 0.0
         },
         "TAO": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 149.8,
+          "close": 150.3,
           "full_exit": null,
           "next_trim": null,
-          "next_add": 185.4,
-          "sma20": 175.555,
+          "next_add": 183.3,
+          "sma20": 173.45499999999998,
           "spark": [
-            235.5,
             235.7,
             232.9,
             231.6,
@@ -2510,20 +2522,20 @@
             144.4,
             155.5,
             152.7,
-            149.8
+            149.8,
+            150.3
           ],
           "target": 0.0
         },
         "UNI": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 3.853,
+          "close": 3.939,
           "full_exit": null,
           "next_trim": null,
           "next_add": 4.827,
-          "sma20": 4.505850000000001,
+          "sma20": 4.4561,
           "spark": [
-            5.95,
             6.011,
             6.371,
             6.127,
@@ -2612,20 +2624,20 @@
             3.751,
             4.009,
             3.909,
-            3.853
+            3.853,
+            3.939
           ],
           "target": 0.0
         },
         "LINK": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 7.273,
+          "close": 7.558,
           "full_exit": null,
           "next_trim": null,
           "next_add": 9.212,
-          "sma20": 8.57075,
+          "sma20": 8.4984,
           "spark": [
-            11.451,
             11.551,
             11.51,
             11.208,
@@ -2714,20 +2726,20 @@
             7.28,
             7.55,
             7.421,
-            7.273
+            7.273,
+            7.558
           ],
           "target": 0.0
         },
         "LTC": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 34.97,
+          "close": 35.88,
           "full_exit": null,
           "next_trim": null,
           "next_add": 43.88,
-          "sma20": 40.178000000000004,
+          "sma20": 39.8575,
           "spark": [
-            52.14,
             53.3,
             53.72,
             53.75,
@@ -2816,20 +2828,20 @@
             32.25,
             34.71,
             35.06,
-            34.97
+            34.97,
+            35.88
           ],
           "target": 0.0
         },
         "ONDO": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 0.225,
+          "close": 0.2321,
           "full_exit": null,
           "next_trim": null,
           "next_add": 0.2806,
-          "sma20": 0.268605,
+          "sma20": 0.265315,
           "spark": [
-            0.3426,
             0.3507,
             0.3487,
             0.3429,
@@ -2918,20 +2930,20 @@
             0.2233,
             0.2305,
             0.2259,
-            0.225
+            0.225,
+            0.2321
           ],
           "target": 0.0
         },
         "INJ": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 5.066,
+          "close": 5.298,
           "full_exit": null,
           "next_trim": null,
           "next_add": 6.299,
-          "sma20": 5.94515,
+          "sma20": 5.85515,
           "spark": [
-            5.944,
             5.739,
             5.984,
             5.902,
@@ -3020,20 +3032,20 @@
             4.887,
             5.344,
             5.3,
-            5.066
+            5.066,
+            5.298
           ],
           "target": 0.0
         },
         "AVAX": {
           "raw": 0.0,
           "votes_on": 0,
-          "close": 5.681,
+          "close": 5.778,
           "full_exit": null,
           "next_trim": null,
           "next_add": 6.586,
-          "sma20": 6.3141,
+          "sma20": 6.25355,
           "spark": [
-            7.424,
             7.461,
             7.4,
             7.29,
@@ -3122,16 +3134,17 @@
             5.357,
             5.677,
             5.572,
-            5.681
+            5.681,
+            5.778
           ],
           "target": 0.0
         }
       },
       "gate": false,
       "funding_hot": false,
-      "funding_median": -0.0002759285714285714,
+      "funding_median": -0.00031421428571428567,
       "total": 0.0,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "live": {
         "start": "2026-10-07",
         "total": -5.0,
@@ -3300,14 +3313,14 @@
         "narrative": "Other",
         "market_cap": 46317520,
         "change_7d": 40.9375,
-        "bitget_volume": 1861476.57,
+        "bitget_volume": 2032829.19,
         "trend": 100.0,
         "age_days": 224,
         "safety": [
           {
             "name": "Real trading volume",
             "ok": true,
-            "detail": "$1.9M a day on Bitget, 40% of its value traded daily"
+            "detail": "$2.0M a day on Bitget, 40% of its value traded daily"
           },
           {
             "name": "Most supply unlocked",
@@ -3337,7 +3350,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 9.1% per 4h candle on average"
+            "detail": "moves 8.6% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -3353,66 +3366,64 @@
         "safe": true,
         "failed_checks": [],
         "unknown_checks": [],
-        "risk_score": 90,
+        "risk_score": 77,
         "risk_rating": "Very high",
         "risk_notes": [
           "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "very volatile (9.1% per 4h candle)",
+          "moderate Bitget volume",
+          "very volatile (8.6% per 4h candle)",
           "over 90% below its all-time high"
         ],
-        "potential": 64.9,
+        "potential": 65.3,
         "potential_notes": [
           "Up 41% this week and +23% over 30 days",
           "Possibly still early: 3,886 CoinGecko watchers and no big run yet (a hint, not proof)",
           "Price is 4% of the way from its all-time low (0.01433) to its high (0.85565)"
         ],
         "plan": {
-          "price": 0.04588,
-          "rsi": 70.5,
+          "price": 0.04654,
+          "rsi": 70.0,
           "risk_pct": 0.25,
-          "notional": 8.759370733589824,
+          "notional": 9.622075872122803,
           "max_loss": 2.5,
           "status": "Wait for pullback",
-          "action": "Uptrend, but price is stretched. Set a buy around 0.03651 (its 20-period average) instead of chasing.",
-          "entry": 0.03651053654187176,
-          "stop": 0.026090114329958836,
+          "action": "Uptrend, but price is stretched. Set a buy around 0.03842 (its 20-period average) instead of chasing.",
+          "entry": 0.03842205782799397,
+          "stop": 0.02843926972212618,
           "tp1": 0.04854,
-          "tp2": 0.07819222538952345,
+          "tp2": 0.0783532102514651,
           "why": {
             "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
-            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 18%)",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 17%)",
             "tp1": "this week's high",
             "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
           },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.03651 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+          "exit_rule": "Sell half at target 1 and move the stop to 0.03842 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
         },
         "scenarios": [
           {
             "case": "Bear",
-            "price": 0.026090114329958836,
-            "pct": -28.540862991597947,
-            "mcap": 26338914.39145935,
+            "price": 0.02843926972212618,
+            "pct": -25.981919423884726,
+            "mcap": 28303318.52470937,
             "note": "stop-loss hit"
           },
           {
             "case": "Base",
             "price": 0.04854,
-            "pct": 32.94792297651492,
-            "mcap": 49002886.2423714,
+            "pct": 26.333681077941094,
+            "mcap": 48307959.19209282,
             "note": "first target, if the setup works"
           },
           {
             "case": "Stretch",
-            "price": 0.07819222538952345,
-            "pct": 114.16345196639179,
-            "mcap": 78937880.63042197,
+            "price": 0.0783532102514651,
+            "pct": 103.9276776955389,
+            "mcap": 77978650.25540267,
             "note": "second target, if the trend runs"
           }
         ],
         "spark": [
-          0.03234,
-          0.03206,
           0.03039,
           0.02905,
           0.03006,
@@ -3452,22 +3463,24 @@
           0.03568,
           0.03559,
           0.04236,
-          0.04588
+          0.04631,
+          0.04722,
+          0.04654
         ],
         "features": {
-          "potential": 64.9,
-          "risk_score": 90,
+          "potential": 65.3,
+          "risk_score": 77,
           "trend": 100.0,
-          "atr_pct": 9.084936540464625,
+          "atr_pct": 8.579963993010558,
           "change_7d": 40.9375,
           "change_30d": 23.1927,
           "market_cap": 46317520,
           "watchers": 3886,
           "age_days": 224,
-          "volume_surge": 1.226642480114193,
+          "volume_surge": 1.2863969907336295,
           "mentions": 0,
           "narrative_change": null,
-          "rsi": 70.5,
+          "rsi": 70.0,
           "unknown_checks": 0
         }
       },
@@ -3477,14 +3490,14 @@
         "narrative": "Other",
         "market_cap": 86219873,
         "change_7d": 9.3753,
-        "bitget_volume": 713395.7,
+        "bitget_volume": 954512.48,
         "trend": 70.0,
         "age_days": 94,
         "safety": [
           {
             "name": "Real trading volume",
             "ok": true,
-            "detail": "$0.7M a day on Bitget, 43% of its value traded daily"
+            "detail": "$1.0M a day on Bitget, 43% of its value traded daily"
           },
           {
             "name": "Most supply unlocked",
@@ -3514,7 +3527,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 5.7% per 4h candle on average"
+            "detail": "moves 6.1% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -3538,60 +3551,59 @@
         "risk_notes": [
           "small market cap (under $200M)",
           "thin Bitget volume (under $2M a day)",
-          "volatile (5.7% per 4h candle)"
+          "volatile (6.1% per 4h candle)"
         ],
-        "potential": 43.5,
+        "potential": 44.3,
         "potential_notes": [
           "Up 9% this week and -17% over 30 days",
+          "Trading volume has risen steadily to 1.8\u00d7 normal over the past day",
           "Price is 13% of the way from its all-time low (0.003317) to its high (0.97103)",
           "New listing: on Bitget for only 94 days"
         ],
         "plan": {
-          "price": 0.13,
-          "rsi": 72.8,
+          "price": 0.1382,
+          "rsi": 71.5,
           "risk_pct": 0.5,
-          "notional": 27.25835894151881,
+          "notional": 27.49366343776157,
           "max_loss": 5.0,
           "status": "Wait for pullback",
-          "action": "Uptrend, but price is stretched. Set a buy around 0.11132 (its 20-period average) instead of chasing.",
-          "entry": 0.11131703077319574,
-          "stop": 0.09089815100643872,
-          "tp1": 0.1394,
+          "action": "Uptrend, but price is stretched. Set a buy around 0.11682 (its 20-period average) instead of chasing.",
+          "entry": 0.11681704030234513,
+          "stop": 0.09557268329499538,
+          "tp1": 0.1468,
           "tp2": 0.1662,
           "why": {
             "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
-            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 18%)",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 17%)",
             "tp1": "this week's high",
             "tp2": "this month's high"
           },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.11132 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+          "exit_rule": "Sell half at target 1 and move the stop to 0.11682 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
         },
         "scenarios": [
           {
             "case": "Bear",
-            "price": 0.09089815100643872,
-            "pct": -18.342997136134287,
-            "mcap": 60286361.8131536,
+            "price": 0.09557268329499538,
+            "pct": -18.18600861001549,
+            "mcap": 59625648.45125705,
             "note": "stop-loss hit"
           },
           {
             "case": "Base",
-            "price": 0.1394,
-            "pct": 25.2279179850047,
-            "mcap": 92454233.0476923,
+            "price": 0.1468,
+            "pct": 25.666597629980338,
+            "mcap": 91585219.65557165,
             "note": "first target, if the setup works"
           },
           {
             "case": "Stretch",
             "price": 0.1662,
-            "pct": 49.303299634919505,
-            "mcap": 110228791.48153844,
+            "pct": 42.273763801789684,
+            "mcap": 103688443.5065123,
             "note": "second target, if the trend runs"
           }
         ],
         "spark": [
-          0.1219,
-          0.1221,
           0.102,
           0.0993,
           0.1072,
@@ -3631,22 +3643,24 @@
           0.1194,
           0.1222,
           0.1332,
-          0.13
+          0.1307,
+          0.1448,
+          0.1382
         ],
         "features": {
-          "potential": 43.5,
+          "potential": 44.3,
           "risk_score": 65,
           "trend": 70.0,
-          "atr_pct": 5.6625287224556775,
+          "atr_pct": 6.148873229334228,
           "change_7d": 9.3753,
           "change_30d": -16.5318,
           "market_cap": 86219873,
           "watchers": 16434,
           "age_days": 94,
-          "volume_surge": 1.3596486170250417,
+          "volume_surge": 1.8144953033177897,
           "mentions": 0,
           "narrative_change": null,
-          "rsi": 72.8,
+          "rsi": 71.5,
           "unknown_checks": 2
         }
       },
@@ -3656,14 +3670,14 @@
         "narrative": "Infrastructure",
         "market_cap": 14146466,
         "change_7d": 43.1374,
-        "bitget_volume": 5657754.18,
+        "bitget_volume": 5096571.78,
         "trend": 100.0,
         "age_days": 300,
         "safety": [
           {
             "name": "Real trading volume",
             "ok": false,
-            "detail": "$5.7M a day on Bitget, 204% of its value traded daily"
+            "detail": "$5.1M a day on Bitget, 204% of its value traded daily"
           },
           {
             "name": "Most supply unlocked",
@@ -3693,7 +3707,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 9.3% per 4h candle on average"
+            "detail": "moves 8.9% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -3719,63 +3733,61 @@
         "risk_notes": [
           "very small market cap (under $50M)",
           "moderate Bitget volume",
-          "very volatile (9.3% per 4h candle)",
+          "very volatile (8.9% per 4h candle)",
           "only 18% of supply unlocked (future selling pressure)",
           "upgradeable contract"
         ],
         "potential": 78.5,
         "potential_notes": [
           "Up 43% this week and +28% over 30 days",
-          "Trading volume has risen steadily to 5.3\u00d7 normal over the past day",
+          "Trading volume has risen steadily to 3.1\u00d7 normal over the past day",
           "Possibly still early: 1,870 CoinGecko watchers and no big run yet (a hint, not proof)",
           "Price is 7% of the way from its all-time low (0.03618) to its high (0.60613)"
         ],
         "plan": {
-          "price": 0.07803,
-          "rsi": 75.8,
+          "price": 0.07766,
+          "rsi": 73.8,
           "risk_pct": 0.25,
-          "notional": 8.530728702195933,
+          "notional": 9.394539119340715,
           "max_loss": 2.5,
           "status": "Wait for pullback",
-          "action": "Uptrend, but price is stretched. Set a buy around 0.06200 (its 20-period average) instead of chasing.",
-          "entry": 0.06200448400986906,
-          "stop": 0.043833561520589745,
+          "action": "Uptrend, but price is stretched. Set a buy around 0.06472 (its 20-period average) instead of chasing.",
+          "entry": 0.06471851779498126,
+          "stop": 0.04749614079147717,
           "tp1": 0.08723,
-          "tp2": 0.13468817396698635,
+          "tp2": 0.13360802580899767,
           "why": {
             "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
-            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 14%)",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 12%)",
             "tp1": "this week's high",
             "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
           },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.06200 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+          "exit_rule": "Sell half at target 1 and move the stop to 0.06472 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
         },
         "scenarios": [
           {
             "case": "Bear",
-            "price": 0.043833561520589745,
-            "pct": -29.305820021640873,
-            "mcap": 7946815.169933758,
+            "price": 0.04749614079147717,
+            "pct": -26.611204320318414,
+            "mcap": 8651848.323948555,
             "note": "stop-loss hit"
           },
           {
             "case": "Base",
             "price": 0.08723,
-            "pct": 40.68337378005737,
-            "mcap": 15814382.022042803,
+            "pct": 34.78368011506661,
+            "mcap": 15889727.390934844,
             "note": "first target, if the setup works"
           },
           {
             "case": "Stretch",
-            "price": 0.13468817396698635,
-            "pct": 117.22328008656349,
-            "mcap": 24418322.102089677,
+            "price": 0.13360802580899767,
+            "pct": 106.44481728127366,
+            "mcap": 24337901.03572119,
             "note": "second target, if the trend runs"
           }
         ],
         "spark": [
-          0.055,
-          0.05523,
           0.0519,
           0.04899,
           0.04975,
@@ -3815,23 +3827,209 @@
           0.08425,
           0.08011,
           0.08108,
-          0.07803
+          0.07763,
+          0.07656,
+          0.07766
         ],
         "features": {
           "potential": 78.5,
           "risk_score": 82,
           "trend": 100.0,
-          "atr_pct": 9.314839158928269,
+          "atr_pct": 8.87065516533819,
           "change_7d": 43.1374,
           "change_30d": 28.2208,
           "market_cap": 14146466,
           "watchers": 1870,
           "age_days": 300,
-          "volume_surge": 5.300380430094941,
+          "volume_surge": 3.12884171265242,
           "mentions": 0,
           "narrative_change": -1.159497741410375,
-          "rsi": 75.8,
+          "rsi": 73.8,
           "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "SOMI",
+        "name": "Somnia",
+        "narrative": "Smart Contract Platform",
+        "market_cap": 27329552,
+        "change_7d": 47.9079,
+        "bitget_volume": 621708.63,
+        "trend": 100.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": true,
+            "detail": "$0.6M a day on Bitget, 36% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": false,
+            "detail": "16% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": false,
+            "detail": "fully diluted value 6.2\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "native coin of its own blockchain (no token contract to exploit)"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+15% today, +48% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 6.6% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": null,
+            "detail": "holder data not available"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Most supply unlocked",
+          "Fair valuation"
+        ],
+        "unknown_checks": [
+          "Spread across many holders"
+        ],
+        "risk_score": 90,
+        "risk_rating": "Very high",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)",
+          "volatile (6.6% per 4h candle)",
+          "only 16% of supply unlocked (future selling pressure)",
+          "over 90% below its all-time high"
+        ],
+        "potential": 71.9,
+        "potential_notes": [
+          "Up 48% this week and -1% over 30 days",
+          "Its sector (Smart Contract Platform) is rising today (+3.7%)",
+          "Possibly still early: 6,991 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 5% of the way from its all-time low (0.08197) to its high (1.84)"
+        ],
+        "plan": {
+          "price": 0.1529,
+          "rsi": 57.9,
+          "risk_pct": 0.25,
+          "notional": 26.122286484506933,
+          "max_loss": 2.5,
+          "status": "Enter zone",
+          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
+          "entry": 0.1529,
+          "stop": 0.13826690116208964,
+          "tp1": 0.1902,
+          "tp2": 0.21143239535164146,
+          "why": {
+            "entry": "today's price, close to its 20-period average, so not chasing",
+            "stop": "below the recent swing low, and at least one normal day's swing away (about 10%)",
+            "tp1": "this week's high",
+            "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.15290 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.13826690116208964,
+            "pct": -9.570372032642481,
+            "mcap": 24714012.198745515,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.1902,
+            "pct": 24.395029431000648,
+            "mcap": 33996604.25376063,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.21143239535164146,
+            "pct": 38.281488130569954,
+            "mcap": 37791711.20501795,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.1087,
+          0.1135,
+          0.1219,
+          0.1153,
+          0.1189,
+          0.1205,
+          0.1223,
+          0.1194,
+          0.1208,
+          0.1192,
+          0.125,
+          0.1144,
+          0.1133,
+          0.1115,
+          0.1134,
+          0.1166,
+          0.1206,
+          0.1182,
+          0.1216,
+          0.1267,
+          0.1302,
+          0.1283,
+          0.1302,
+          0.1316,
+          0.1379,
+          0.1402,
+          0.1427,
+          0.1407,
+          0.1412,
+          0.1464,
+          0.1501,
+          0.1525,
+          0.1442,
+          0.1484,
+          0.1495,
+          0.1486,
+          0.1496,
+          0.151,
+          0.1518,
+          0.1732,
+          0.1574,
+          0.1529
+        ],
+        "features": {
+          "potential": 71.9,
+          "risk_score": 90,
+          "trend": 100.0,
+          "atr_pct": 6.593568425858622,
+          "change_7d": 47.9079,
+          "change_30d": -0.6452,
+          "market_cap": 27329552,
+          "watchers": 6991,
+          "age_days": 300,
+          "volume_surge": 0.9856633669393676,
+          "mentions": 0,
+          "narrative_change": 3.7117341702809954,
+          "rsi": 57.9,
+          "unknown_checks": 1
         }
       },
       {
@@ -3840,14 +4038,14 @@
         "narrative": "NFT",
         "market_cap": 16296000,
         "change_7d": 13.3204,
-        "bitget_volume": 4040565.75,
+        "bitget_volume": 4149494.98,
         "trend": 100.0,
         "age_days": 300,
         "safety": [
           {
             "name": "Real trading volume",
             "ok": true,
-            "detail": "$4.0M a day on Bitget, 37% of its value traded daily"
+            "detail": "$4.1M a day on Bitget, 37% of its value traded daily"
           },
           {
             "name": "Most supply unlocked",
@@ -3877,7 +4075,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 4.0% per 4h candle on average"
+            "detail": "moves 3.9% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -3904,58 +4102,56 @@
           "moderate Bitget volume",
           "only 18% of supply unlocked (future selling pressure)"
         ],
-        "potential": 67.6,
+        "potential": 67.7,
         "potential_notes": [
           "Up 13% this week and +28% over 30 days",
           "Possibly still early: 1,194 CoinGecko watchers and no big run yet (a hint, not proof)",
           "Price is 15% of the way from its all-time low (0.01507) to its high (0.11602)"
         ],
         "plan": {
-          "price": 0.030351,
-          "rsi": 52.4,
+          "price": 0.030048,
+          "rsi": 50.1,
           "risk_pct": 0.5,
-          "notional": 47.37283986267351,
+          "notional": 49.36728675492221,
           "max_loss": 5.0,
           "status": "Enter zone",
           "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
-          "entry": 0.030351,
-          "stop": 0.027147582167336513,
+          "entry": 0.030048,
+          "stop": 0.027004689138176705,
           "tp1": 0.033638,
-          "tp2": 0.04316467133065395,
+          "tp2": 0.04222124344729317,
           "why": {
             "entry": "today's price, close to its 20-period average, so not chasing",
-            "stop": "below the recent swing low, and at least one normal day's swing away (about 11%)",
+            "stop": "below the recent swing low, and at least one normal day's swing away (about 10%)",
             "tp1": "this week's high",
             "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
           },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.03035 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+          "exit_rule": "Sell half at target 1 and move the stop to 0.03005 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
         },
         "scenarios": [
           {
             "case": "Bear",
-            "price": 0.027147582167336513,
-            "pct": -10.554570961956733,
-            "mcap": 14576027.116039531,
+            "price": 0.027004689138176705,
+            "pct": -10.12816447624898,
+            "mcap": 14645514.316950465,
             "note": "stop-loss hit"
           },
           {
             "case": "Base",
             "price": 0.033638,
-            "pct": 10.829956179368061,
-            "mcap": 18060849.65898982,
+            "pct": 11.947550585729516,
+            "mcap": 18242972.84345048,
             "note": "first target, if the setup works"
           },
           {
             "case": "Stretch",
-            "price": 0.04316467133065395,
-            "pct": 42.21828384782693,
-            "mcap": 23175891.535841875,
+            "price": 0.04222124344729317,
+            "pct": 40.51265790499592,
+            "mcap": 22897942.732198138,
             "note": "second target, if the trend runs"
           }
         ],
         "spark": [
-          0.02745,
-          0.027354,
           0.026679,
           0.026566,
           0.027567,
@@ -3995,23 +4191,1654 @@
           0.031698,
           0.031523,
           0.030745,
-          0.030351
+          0.030434,
+          0.030869,
+          0.030048
         ],
         "features": {
-          "potential": 67.6,
+          "potential": 67.7,
           "risk_score": 62,
           "trend": 100.0,
-          "atr_pct": 3.9702736632134292,
+          "atr_pct": 3.8926154904917,
           "change_7d": 13.3204,
           "change_30d": 28.0129,
           "market_cap": 16296000,
           "watchers": 1194,
           "age_days": 300,
-          "volume_surge": 0.5789841592897771,
+          "volume_surge": 0.5822922594610462,
           "mentions": 0,
           "narrative_change": 0.04825084052400499,
-          "rsi": 52.4,
+          "rsi": 50.1,
           "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "BANANAS31",
+        "name": "Banana For Scale",
+        "narrative": "Meme",
+        "market_cap": 53329164,
+        "change_7d": 12.5024,
+        "bitget_volume": 169385.31,
+        "trend": 70.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.2M a day on Bitget, 16% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": true,
+            "detail": "100% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": true,
+            "detail": "fully diluted value 1.0\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on binance smart chain"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+18% today, +13% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 4.0% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": true,
+            "detail": "top 10 private wallets hold 26% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": false,
+            "detail": "meme coin: nothing behind it but attention"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Real product"
+        ],
+        "unknown_checks": [],
+        "risk_score": 60,
+        "risk_rating": "High",
+        "risk_notes": [
+          "small market cap (under $200M)",
+          "thin Bitget volume (under $2M a day)",
+          "over 90% below its all-time high"
+        ],
+        "potential": 62.3,
+        "potential_notes": [
+          "Up 13% this week and -7% over 30 days",
+          "Trading volume has risen steadily to 2.0\u00d7 normal over the past day",
+          "Possibly still early: 3,136 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 8% of the way from its all-time low (0.0007234) to its high (0.05774)"
+        ],
+        "plan": {
+          "price": 0.005019,
+          "rsi": 64.6,
+          "risk_pct": 0.5,
+          "notional": 46.39732366547402,
+          "max_loss": 5.0,
+          "status": "Wait for pullback",
+          "action": "Uptrend, but price is stretched. Set a buy around 0.004641 (its 20-period average) instead of chasing.",
+          "entry": 0.004640800378987557,
+          "stop": 0.004140685284801537,
+          "tp1": 0.005515,
+          "tp2": 0.006045,
+          "why": {
+            "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 9%)",
+            "tp1": "this week's high",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.004641 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.004140685284801537,
+            "pct": -10.776483652484226,
+            "mcap": 43996669.58070689,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.005515,
+            "pct": 18.837259731545686,
+            "mcap": 58599390.20920502,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.006045,
+            "pct": 30.25770354980848,
+            "mcap": 64230881.92468619,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.004697,
+          0.004515,
+          0.004643,
+          0.004444,
+          0.004583,
+          0.004547,
+          0.004437,
+          0.004413,
+          0.004399,
+          0.004405,
+          0.003928,
+          0.003933,
+          0.004102,
+          0.003955,
+          0.003782,
+          0.003874,
+          0.003892,
+          0.004017,
+          0.004022,
+          0.004058,
+          0.004177,
+          0.004228,
+          0.004199,
+          0.00421,
+          0.004235,
+          0.004183,
+          0.004185,
+          0.004167,
+          0.004192,
+          0.00426,
+          0.004361,
+          0.004464,
+          0.004373,
+          0.004499,
+          0.004488,
+          0.004566,
+          0.004666,
+          0.004773,
+          0.005207,
+          0.005389,
+          0.005001,
+          0.005019
+        ],
+        "features": {
+          "potential": 62.3,
+          "risk_score": 60,
+          "trend": 70.0,
+          "atr_pct": 3.9857748092131495,
+          "change_7d": 12.5024,
+          "change_30d": -7.4043,
+          "market_cap": 53329164,
+          "watchers": 3136,
+          "age_days": 300,
+          "volume_surge": 1.9702558817583755,
+          "mentions": 0,
+          "narrative_change": -1.768143327152941,
+          "rsi": 64.6,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "O",
+        "name": "o1.exchange",
+        "narrative": "Decentralized Exchange (DEX)",
+        "market_cap": 131856945,
+        "change_7d": 51.9802,
+        "bitget_volume": 365026.02,
+        "trend": 100.0,
+        "age_days": 176,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": true,
+            "detail": "$0.4M a day on Bitget, 2% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": false,
+            "detail": "16% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": false,
+            "detail": "fully diluted value 6.3\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on base"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "-7% today, +52% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 176 days"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 6.3% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 96% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Most supply unlocked",
+          "Fair valuation",
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 75,
+        "risk_rating": "Very high",
+        "risk_notes": [
+          "small market cap (under $200M)",
+          "thin Bitget volume (under $2M a day)",
+          "volatile (6.3% per 4h candle)",
+          "only 16% of supply unlocked (future selling pressure)"
+        ],
+        "potential": 61.4,
+        "potential_notes": [
+          "Up 52% this week and +82% over 30 days",
+          "Its sector (Decentralized Exchange (DEX)) is rising today (+3.2%)",
+          "Price is 55% of the way from its all-time low (0.33476) to its high (1.23)",
+          "New listing: on Bitget for only 176 days"
+        ],
+        "plan": {
+          "price": 0.80606,
+          "rsi": 46.1,
+          "risk_pct": 0.25,
+          "notional": 16.5663662675308,
+          "max_loss": 2.5,
+          "status": "Enter zone",
+          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
+          "entry": 0.80606,
+          "stop": 0.6844189613161223,
+          "tp1": 1.02276,
+          "tp2": 1.23,
+          "why": {
+            "entry": "today's price, close to its 20-period average, so not chasing",
+            "stop": "below the recent swing low, and at least one normal day's swing away (about 15%)",
+            "tp1": "this week's high",
+            "tp2": "the old all-time high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.80606 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.6844189613161223,
+            "pct": -15.090816897486247,
+            "mcap": 111958654.86343084,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 1.02276,
+            "pct": 26.883854799890816,
+            "mcap": 167305174.6373719,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 1.23,
+            "pct": 52.59409969481179,
+            "mcap": 201205918.10783315,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.54489,
+          0.50933,
+          0.55435,
+          0.56329,
+          0.594,
+          0.59504,
+          0.64307,
+          0.63932,
+          0.64366,
+          0.62175,
+          0.58271,
+          0.76016,
+          0.83471,
+          0.84498,
+          0.96174,
+          0.94185,
+          0.92768,
+          0.89858,
+          0.85572,
+          0.85321,
+          0.871,
+          0.84045,
+          0.85297,
+          0.85558,
+          0.83419,
+          0.84463,
+          0.90434,
+          0.87903,
+          0.85774,
+          0.86966,
+          0.85236,
+          0.8514,
+          0.87597,
+          0.88668,
+          0.85551,
+          0.85083,
+          0.86014,
+          0.87465,
+          0.84731,
+          0.82247,
+          0.80584,
+          0.80606
+        ],
+        "features": {
+          "potential": 61.4,
+          "risk_score": 75,
+          "trend": 100.0,
+          "atr_pct": 6.307320592640994,
+          "change_7d": 51.9802,
+          "change_30d": 82.0807,
+          "market_cap": 131856945,
+          "watchers": 914,
+          "age_days": 176,
+          "volume_surge": 0.32349265337458205,
+          "mentions": 0,
+          "narrative_change": 3.215830308897568,
+          "rsi": 46.1,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "GRVT",
+        "name": "GRVT Token",
+        "narrative": "Decentralized Finance (DeFi)",
+        "market_cap": 14297419,
+        "change_7d": 15.353,
+        "bitget_volume": 167575.56,
+        "trend": 70.0,
+        "age_days": 133,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.2M a day on Bitget, 21% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": false,
+            "detail": "11% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": false,
+            "detail": "fully diluted value 8.7\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on ethereum"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+2% today, +15% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 133 days"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 4.4% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 86% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Most supply unlocked",
+          "Fair valuation",
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 75,
+        "risk_rating": "Very high",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)",
+          "only 11% of supply unlocked (future selling pressure)"
+        ],
+        "potential": 55.9,
+        "potential_notes": [
+          "Up 15% this week and -38% over 30 days",
+          "Possibly still early: 1,878 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 11% of the way from its all-time low (0.08511) to its high (0.45446)",
+          "New listing: on Bitget for only 133 days"
+        ],
+        "plan": {
+          "price": 0.1279,
+          "rsi": 68.0,
+          "risk_pct": 0.25,
+          "notional": 18.931613071603604,
+          "max_loss": 2.5,
+          "status": "Wait for pullback",
+          "action": "Uptrend, but price is stretched. Set a buy around 0.11955 (its 20-period average) instead of chasing.",
+          "entry": 0.11954557840589426,
+          "stop": 0.10375907649058651,
+          "tp1": 0.15111858223650976,
+          "tp2": 0.2028,
+          "why": {
+            "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 13%)",
+            "tp1": "2\u00d7 the risk (no chart level close enough)",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.11955 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.10375907649058651,
+            "pct": -13.205425182441877,
+            "mcap": 11598803.687560318,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.15111858223650976,
+            "pct": 26.410850364883732,
+            "mcap": 16892929.545905683,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.2028,
+            "pct": 69.64240978568961,
+            "mcap": 22670184.309616886,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.1058,
+          0.1016,
+          0.1054,
+          0.1036,
+          0.1045,
+          0.1037,
+          0.1033,
+          0.1003,
+          0.1055,
+          0.1044,
+          0.0926,
+          0.0925,
+          0.0929,
+          0.0928,
+          0.0942,
+          0.0934,
+          0.0949,
+          0.0964,
+          0.0958,
+          0.1006,
+          0.0991,
+          0.0982,
+          0.0987,
+          0.1003,
+          0.1049,
+          0.1103,
+          0.1122,
+          0.1187,
+          0.1184,
+          0.1228,
+          0.1277,
+          0.1283,
+          0.1207,
+          0.1215,
+          0.1245,
+          0.1236,
+          0.1232,
+          0.1224,
+          0.1243,
+          0.1253,
+          0.1289,
+          0.1279
+        ],
+        "features": {
+          "potential": 55.9,
+          "risk_score": 75,
+          "trend": 70.0,
+          "atr_pct": 4.448120558337161,
+          "change_7d": 15.353,
+          "change_30d": -38.2014,
+          "market_cap": 14297419,
+          "watchers": 1878,
+          "age_days": 133,
+          "volume_surge": 0.35584310764393173,
+          "mentions": 0,
+          "narrative_change": 1.4054147816845735,
+          "rsi": 68.0,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "MUBARAK",
+        "name": "Mubarak",
+        "narrative": "Meme",
+        "market_cap": 26610229,
+        "change_7d": 12.4848,
+        "bitget_volume": 73091.27,
+        "trend": 70.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.1M a day on Bitget, 27% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": true,
+            "detail": "100% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": true,
+            "detail": "fully diluted value 1.0\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on binance smart chain"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+1% today, +12% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 4.7% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 85% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": false,
+            "detail": "meme coin: nothing behind it but attention"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Spread across many holders",
+          "Real product"
+        ],
+        "unknown_checks": [],
+        "risk_score": 65,
+        "risk_rating": "High",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)"
+        ],
+        "potential": 50.8,
+        "potential_notes": [
+          "Up 12% this week and -33% over 30 days",
+          "Possibly still early: 3,803 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 9% of the way from its all-time low (0.009219) to its high (0.21123)"
+        ],
+        "plan": {
+          "price": 0.02637,
+          "rsi": 56.5,
+          "risk_pct": 0.5,
+          "notional": 44.66388206228781,
+          "max_loss": 5.0,
+          "status": "Enter zone",
+          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
+          "entry": 0.02637,
+          "stop": 0.02341795029200276,
+          "tp1": 0.03227409941599449,
+          "tp2": 0.03924,
+          "why": {
+            "entry": "today's price, close to its 20-period average, so not chasing",
+            "stop": "below the recent swing low, and at least one normal day's swing away (about 11%)",
+            "tp1": "2\u00d7 the risk (no chart level close enough)",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.02637 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.02341795029200276,
+            "pct": -11.194727751222,
+            "mcap": 23631286.309473272,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.03227409941599449,
+            "pct": 22.389455502444022,
+            "mcap": 32568114.38105345,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.03924,
+            "pct": 48.805460750853236,
+            "mcap": 39597473.87030716,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.02273,
+          0.02239,
+          0.02338,
+          0.022,
+          0.02282,
+          0.02307,
+          0.02279,
+          0.02254,
+          0.02297,
+          0.02251,
+          0.02013,
+          0.02038,
+          0.0211,
+          0.02072,
+          0.01942,
+          0.01996,
+          0.02053,
+          0.02094,
+          0.02144,
+          0.02261,
+          0.02457,
+          0.02407,
+          0.02411,
+          0.02659,
+          0.0284,
+          0.02744,
+          0.02738,
+          0.02672,
+          0.02709,
+          0.02627,
+          0.02553,
+          0.02458,
+          0.02391,
+          0.026,
+          0.02508,
+          0.02459,
+          0.02516,
+          0.02587,
+          0.02702,
+          0.02641,
+          0.0265,
+          0.02637
+        ],
+        "features": {
+          "potential": 50.8,
+          "risk_score": 65,
+          "trend": 70.0,
+          "atr_pct": 4.704959939308324,
+          "change_7d": 12.4848,
+          "change_30d": -32.7611,
+          "market_cap": 26610229,
+          "watchers": 3803,
+          "age_days": 300,
+          "volume_surge": 0.5400905763257732,
+          "mentions": 0,
+          "narrative_change": -1.768143327152941,
+          "rsi": 56.5,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "RIF",
+        "name": "Rootstock Infrastructure Framework",
+        "narrative": "Other",
+        "market_cap": 37989223,
+        "change_7d": 13.5132,
+        "bitget_volume": 44597.98,
+        "trend": 70.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.0M a day on Bitget, 21% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": true,
+            "detail": "100% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": true,
+            "detail": "fully diluted value 1.0\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on ethereum"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+12% today, +14% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 2.9% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 100% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 70,
+        "risk_rating": "High",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)",
+          "over 90% below its all-time high"
+        ],
+        "potential": 50.6,
+        "potential_notes": [
+          "Up 14% this week and -34% over 30 days",
+          "Trading volume has risen steadily to 2.2\u00d7 normal over the past day",
+          "Price is 6% of the way from its all-time low (0.009147) to its high (0.45594)"
+        ],
+        "plan": {
+          "price": 0.03921,
+          "rsi": 77.2,
+          "risk_pct": 0.5,
+          "notional": 49.08161848073355,
+          "max_loss": 5.0,
+          "status": "Wait for pullback",
+          "action": "Uptrend, but price is stretched. Set a buy around 0.03506 (its 20-period average) instead of chasing.",
+          "entry": 0.03505755482381087,
+          "stop": 0.03148620205377413,
+          "tp1": 0.04008,
+          "tp2": 0.05785,
+          "why": {
+            "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 10%)",
+            "tp1": "this week's high",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.03506 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.03148620205377413,
+            "pct": -10.187113128640402,
+            "mcap": 30505900.312264305,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.04008,
+            "pct": 14.326284880478646,
+            "mcap": 38832136.13465952,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.05785,
+            "pct": 65.0143607868186,
+            "mcap": 56048879.126498334,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.03195,
+          0.03082,
+          0.03188,
+          0.0313,
+          0.03182,
+          0.03243,
+          0.03245,
+          0.03262,
+          0.03245,
+          0.0328,
+          0.02858,
+          0.02954,
+          0.03047,
+          0.0299,
+          0.02877,
+          0.02941,
+          0.03023,
+          0.03019,
+          0.02997,
+          0.02981,
+          0.03037,
+          0.03021,
+          0.03037,
+          0.03125,
+          0.03164,
+          0.03253,
+          0.0324,
+          0.03248,
+          0.03237,
+          0.03291,
+          0.0334,
+          0.03367,
+          0.0336,
+          0.03381,
+          0.03406,
+          0.03435,
+          0.03635,
+          0.03637,
+          0.03699,
+          0.0381,
+          0.04008,
+          0.03921
+        ],
+        "features": {
+          "potential": 50.6,
+          "risk_score": 70,
+          "trend": 70.0,
+          "atr_pct": 2.9038442858254054,
+          "change_7d": 13.5132,
+          "change_30d": -34.1803,
+          "market_cap": 37989223,
+          "watchers": 9470,
+          "age_days": 300,
+          "volume_surge": 2.2215730032332033,
+          "mentions": 0,
+          "narrative_change": null,
+          "rsi": 77.2,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "NMR",
+        "name": "Numeraire",
+        "narrative": "Decentralized Finance (DeFi)",
+        "market_cap": 50181237,
+        "change_7d": -2.9907,
+        "bitget_volume": 182426.38,
+        "trend": 70.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.2M a day on Bitget, 48% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": true,
+            "detail": "66% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": true,
+            "detail": "fully diluted value 1.5\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on ethereum"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "-6% today, -3% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 7.3% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 58% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 70,
+        "risk_rating": "High",
+        "risk_notes": [
+          "small market cap (under $200M)",
+          "thin Bitget volume (under $2M a day)",
+          "volatile (7.3% per 4h candle)",
+          "over 90% below its all-time high"
+        ],
+        "potential": 48.9,
+        "potential_notes": [
+          "Trading volume has risen steadily to 1.7\u00d7 normal over the past day",
+          "Price is 5% of the way from its all-time low (2.06) to its high (93.15)"
+        ],
+        "plan": {
+          "price": 7.047,
+          "rsi": 52.0,
+          "risk_pct": 0.5,
+          "notional": 43.86832296531506,
+          "max_loss": 5.0,
+          "status": "Enter zone",
+          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
+          "entry": 7.047,
+          "stop": 6.2438008435640695,
+          "tp1": 9.149,
+          "tp2": 10.259796625743721,
+          "why": {
+            "entry": "today's price, close to its 20-period average, so not chasing",
+            "stop": "below the recent swing low, and at least one normal day's swing away (about 11%)",
+            "tp1": "this week's high",
+            "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 7.05 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 6.2438008435640695,
+            "pct": -11.397745940626224,
+            "mcap": 44461707.09687647,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 9.149,
+            "pct": 29.828295728678867,
+            "mcap": 65149444.77266922,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 10.259796625743721,
+            "pct": 45.59098376250492,
+            "mcap": 73059356.61249411,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          6.893,
+          6.782,
+          7.057,
+          6.934,
+          7.103,
+          6.965,
+          6.831,
+          6.793,
+          6.756,
+          6.664,
+          5.941,
+          6.006,
+          6.034,
+          5.821,
+          5.537,
+          5.7,
+          5.86,
+          5.922,
+          5.888,
+          6.012,
+          6.174,
+          6.11,
+          6.135,
+          6.187,
+          6.358,
+          6.336,
+          6.354,
+          6.26,
+          6.259,
+          6.524,
+          7.676,
+          7.959,
+          7.394,
+          7.318,
+          7.459,
+          7.888,
+          7.76,
+          7.117,
+          7.065,
+          7.016,
+          7.215,
+          7.047
+        ],
+        "features": {
+          "potential": 48.9,
+          "risk_score": 70,
+          "trend": 70.0,
+          "atr_pct": 7.3128685758673555,
+          "change_7d": -2.9907,
+          "change_30d": -24.4112,
+          "market_cap": 50181237,
+          "watchers": 33608,
+          "age_days": 300,
+          "volume_surge": 1.7074571847416344,
+          "mentions": 0,
+          "narrative_change": 1.4054147816845735,
+          "rsi": 52.0,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "AXIS",
+        "name": "Axis Robotics",
+        "narrative": "Artificial Intelligence (AI)",
+        "market_cap": 10750266,
+        "change_7d": -8.0223,
+        "bitget_volume": 112877.35,
+        "trend": 45.0,
+        "age_days": 50,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.1M a day on Bitget, 301% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": false,
+            "detail": "16% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": false,
+            "detail": "fully diluted value 6.1\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on base"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+15% today, -8% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 50 days"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 8.1% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 99% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Most supply unlocked",
+          "Fair valuation",
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 95,
+        "risk_rating": "Very high",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)",
+          "very volatile (8.1% per 4h candle)",
+          "only 16% of supply unlocked (future selling pressure)",
+          "upgradeable contract"
+        ],
+        "potential": 48.7,
+        "potential_notes": [
+          "Possibly still early: 946 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 5% of the way from its all-time low (0.04842) to its high (0.37018)",
+          "New listing: on Bitget for only 50 days"
+        ],
+        "plan": {
+          "price": 0.06456,
+          "rsi": 56.2,
+          "risk_pct": 0.25,
+          "notional": 13.955179844832514,
+          "max_loss": 2.5,
+          "status": "Watch for breakout",
+          "action": "Not trending yet. Buy only if a 4h candle closes above 0.07301 (the recent high) on rising volume.",
+          "entry": 0.07337505,
+          "stop": 0.06023028031307078,
+          "tp1": 0.09966458937385843,
+          "tp2": 0.11032,
+          "why": {
+            "entry": "just above the recent high; only on a 4h close above it",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 18%)",
+            "tp1": "2\u00d7 the risk (no chart level close enough)",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.07338 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.06023028031307078,
+            "pct": -17.914495031934173,
+            "mcap": 10029298.863384048,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.09966458937385843,
+            "pct": 35.828990063868346,
+            "mcap": 16595738.019667773,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.11032,
+            "pct": 50.35083451391176,
+            "mcap": 18370033.226765797,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.07174,
+          0.07027,
+          0.07167,
+          0.06622,
+          0.06874,
+          0.06865,
+          0.06628,
+          0.06586,
+          0.06628,
+          0.0651,
+          0.05502,
+          0.05308,
+          0.05295,
+          0.05168,
+          0.05032,
+          0.05022,
+          0.05382,
+          0.0531,
+          0.05245,
+          0.05414,
+          0.05606,
+          0.05541,
+          0.05571,
+          0.0547,
+          0.0546,
+          0.05348,
+          0.05418,
+          0.05343,
+          0.0535,
+          0.0566,
+          0.06157,
+          0.0579,
+          0.05517,
+          0.05611,
+          0.05853,
+          0.06831,
+          0.06626,
+          0.06662,
+          0.06321,
+          0.06495,
+          0.06703,
+          0.06456
+        ],
+        "features": {
+          "potential": 48.7,
+          "risk_score": 95,
+          "trend": 45.0,
+          "atr_pct": 8.08157653441409,
+          "change_7d": -8.0223,
+          "change_30d": -42.7059,
+          "market_cap": 10750266,
+          "watchers": 946,
+          "age_days": 50,
+          "volume_surge": 0.952023430115069,
+          "mentions": 0,
+          "narrative_change": -1.9839514583320894,
+          "rsi": 56.2,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "ALLO",
+        "name": "Allora",
+        "narrative": "Artificial Intelligence (AI)",
+        "market_cap": 73179231,
+        "change_7d": 63.1455,
+        "bitget_volume": 915772.31,
+        "trend": 70.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": true,
+            "detail": "$0.9M a day on Bitget, 112% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": true,
+            "detail": "44% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": true,
+            "detail": "fully diluted value 1.8\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": true,
+            "detail": "contract scanned clean on ethereum"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+58% today, +63% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 7.4% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": false,
+            "detail": "top 10 private wallets hold 93% of supply"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Spread across many holders"
+        ],
+        "unknown_checks": [],
+        "risk_score": 65,
+        "risk_rating": "High",
+        "risk_notes": [
+          "small market cap (under $200M)",
+          "thin Bitget volume (under $2M a day)",
+          "volatile (7.4% per 4h candle)",
+          "upgradeable contract"
+        ],
+        "potential": 40.2,
+        "potential_notes": [
+          "Up 63% this week and +27% over 30 days",
+          "Today is a spike (+30% in 24h, volume 23\u00d7 normal), not steady buying. Spikes often give part of it back",
+          "Price is 8% of the way from its all-time low (0.04769) to its high (1.60)"
+        ],
+        "plan": {
+          "price": 0.1431,
+          "rsi": 66.3,
+          "risk_pct": 0.5,
+          "notional": 25.08223684210527,
+          "max_loss": 5.0,
+          "status": "Wait for pullback",
+          "spike": true,
+          "action": "Don't buy the spike (+30% in 24h). Set a limit buy at 0.10980, the top of the range it broke out of. Skip it if price is still above 0.12645 after a day or two.",
+          "entry": 0.1098,
+          "stop": 0.087912,
+          "tp1": 0.1948,
+          "tp2": 1.6,
+          "why": {
+            "entry": "the top of the range it traded in before the spike",
+            "stop": "below that pre-spike range: a close under it means the breakout failed",
+            "tp1": "the spike high",
+            "tp2": "the old all-time high"
+          },
+          "exit_rule": "Stop below the pre-spike range at 0.08791: a close under it means the breakout failed. Sell half at 0.19480 (the spike high) and move the stop to your buy price; sell the rest at 1.60, the old all-time high."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.087912,
+            "pct": -19.934426229508183,
+            "mcap": 44956901.15773585,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.1948,
+            "pct": 77.41347905282332,
+            "mcap": 99617849.04821803,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 1.6,
+            "pct": 1357.1948998178507,
+            "mcap": 818216419.2872118,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.118,
+          0.122,
+          0.1368,
+          0.1212,
+          0.1224,
+          0.1214,
+          0.1213,
+          0.123,
+          0.118,
+          0.1135,
+          0.0997,
+          0.1006,
+          0.0992,
+          0.0947,
+          0.0892,
+          0.0883,
+          0.0909,
+          0.0905,
+          0.0901,
+          0.0929,
+          0.0954,
+          0.0952,
+          0.0972,
+          0.0997,
+          0.0983,
+          0.0978,
+          0.0987,
+          0.0997,
+          0.1009,
+          0.1037,
+          0.1051,
+          0.1055,
+          0.1045,
+          0.1062,
+          0.1077,
+          0.1098,
+          0.111,
+          0.118,
+          0.1436,
+          0.1658,
+          0.1574,
+          0.1431
+        ],
+        "features": {
+          "potential": 40.2,
+          "risk_score": 65,
+          "trend": 70.0,
+          "atr_pct": 7.427778495129251,
+          "change_7d": 63.1455,
+          "change_30d": 26.9963,
+          "market_cap": 73179231,
+          "watchers": 3690,
+          "age_days": 300,
+          "volume_surge": 23.238806527168446,
+          "mentions": 0,
+          "narrative_change": -1.9839514583320894,
+          "rsi": 66.3,
+          "unknown_checks": 0
+        }
+      },
+      {
+        "symbol": "INIT",
+        "name": "Initia",
+        "narrative": "Infrastructure",
+        "market_cap": 35158402,
+        "change_7d": 63.4867,
+        "bitget_volume": 124062.79,
+        "trend": 100.0,
+        "age_days": 300,
+        "safety": [
+          {
+            "name": "Real trading volume",
+            "ok": false,
+            "detail": "$0.1M a day on Bitget, 114% of its value traded daily"
+          },
+          {
+            "name": "Most supply unlocked",
+            "ok": false,
+            "detail": "22% of supply in circulation"
+          },
+          {
+            "name": "Fair valuation",
+            "ok": false,
+            "detail": "fully diluted value 4.5\u00d7 market cap"
+          },
+          {
+            "name": "Contract safe",
+            "ok": null,
+            "detail": "contract on initia, which the free scanner doesn't cover"
+          },
+          {
+            "name": "Not a pump-and-dump",
+            "ok": true,
+            "detail": "+12% today, +63% this week"
+          },
+          {
+            "name": "Enough trading history",
+            "ok": true,
+            "detail": "trading on Bitget for 300 days+"
+          },
+          {
+            "name": "Volatility under control",
+            "ok": true,
+            "detail": "moves 6.2% per 4h candle on average"
+          },
+          {
+            "name": "Spread across many holders",
+            "ok": null,
+            "detail": "holder data not available"
+          },
+          {
+            "name": "Real product",
+            "ok": true,
+            "detail": "has a website"
+          }
+        ],
+        "safe": false,
+        "failed_checks": [
+          "Real trading volume",
+          "Most supply unlocked",
+          "Fair valuation"
+        ],
+        "unknown_checks": [
+          "Contract safe",
+          "Spread across many holders"
+        ],
+        "risk_score": 85,
+        "risk_rating": "Very high",
+        "risk_notes": [
+          "very small market cap (under $50M)",
+          "thin Bitget volume (under $2M a day)",
+          "volatile (6.2% per 4h candle)",
+          "only 22% of supply unlocked (future selling pressure)"
+        ],
+        "potential": 76.2,
+        "potential_notes": [
+          "Up 63% this week and +14% over 30 days",
+          "Trading volume has risen steadily to 2.3\u00d7 normal over the past day",
+          "Possibly still early: 5,413 CoinGecko watchers and no big run yet (a hint, not proof)",
+          "Price is 8% of the way from its all-time low (0.04739) to its high (1.42)"
+        ],
+        "plan": {
+          "price": 0.15368,
+          "rsi": 75.7,
+          "risk_pct": 0.25,
+          "notional": 13.755828016880365,
+          "max_loss": 2.5,
+          "status": "Wait for pullback",
+          "action": "Uptrend, but price is stretched. Set a buy around 0.13501 (its 20-period average) instead of chasing.",
+          "entry": 0.13500789029717936,
+          "stop": 0.11047140108484234,
+          "tp1": 0.16865,
+          "tp2": 0.32832,
+          "why": {
+            "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
+            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 18%)",
+            "tp1": "this week's high",
+            "tp2": "this month's high"
+          },
+          "exit_rule": "Sell half at target 1 and move the stop to 0.13501 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+        },
+        "scenarios": [
+          {
+            "case": "Bear",
+            "price": 0.11047140108484234,
+            "pct": -18.174114978263344,
+            "mcap": 25273281.68170304,
+            "note": "stop-loss hit"
+          },
+          {
+            "case": "Base",
+            "price": 0.16865,
+            "pct": 24.918624851308778,
+            "mcap": 38583189.07665278,
+            "note": "first target, if the setup works"
+          },
+          {
+            "case": "Stretch",
+            "price": 0.32832,
+            "pct": 143.1857866064732,
+            "mcap": 75111963.46069755,
+            "note": "second target, if the trend runs"
+          }
+        ],
+        "spark": [
+          0.09707,
+          0.0991,
+          0.10211,
+          0.10236,
+          0.11593,
+          0.11269,
+          0.10951,
+          0.11633,
+          0.11412,
+          0.11344,
+          0.10738,
+          0.10992,
+          0.10935,
+          0.10855,
+          0.10176,
+          0.10287,
+          0.10726,
+          0.10852,
+          0.10832,
+          0.10625,
+          0.10923,
+          0.10674,
+          0.1086,
+          0.10943,
+          0.10798,
+          0.11116,
+          0.11464,
+          0.11449,
+          0.11784,
+          0.12167,
+          0.12128,
+          0.13732,
+          0.1412,
+          0.13814,
+          0.13945,
+          0.1404,
+          0.13478,
+          0.14594,
+          0.15418,
+          0.15407,
+          0.15236,
+          0.15368
+        ],
+        "features": {
+          "potential": 76.2,
+          "risk_score": 85,
+          "trend": 100.0,
+          "atr_pct": 6.187483342101915,
+          "change_7d": 63.4867,
+          "change_30d": 13.9892,
+          "market_cap": 35158402,
+          "watchers": 5413,
+          "age_days": 300,
+          "volume_surge": 2.2825649161434236,
+          "mentions": 0,
+          "narrative_change": -1.159497741410375,
+          "rsi": 75.7,
+          "unknown_checks": 2
         }
       },
       {
@@ -4020,7 +5847,7 @@
         "narrative": "Decentralized Finance (DeFi)",
         "market_cap": 27525037,
         "change_7d": 6.3361,
-        "bitget_volume": 347174.32,
+        "bitget_volume": 344584.29,
         "trend": 70.0,
         "age_days": 71,
         "safety": [
@@ -4085,7 +5912,7 @@
           "only 19% of supply unlocked (future selling pressure)",
           "upgradeable contract"
         ],
-        "potential": 62.2,
+        "potential": 62.1,
         "potential_notes": [
           "Up 6% this week and +23% over 30 days",
           "Possibly still early: 452 CoinGecko watchers and no big run yet (a hint, not proof)",
@@ -4093,51 +5920,13 @@
           "New listing: on Bitget for only 71 days"
         ],
         "plan": {
-          "price": 0.14503,
-          "rsi": 54.8,
-          "risk_pct": 0.25,
-          "notional": 21.885477983010542,
-          "max_loss": 2.5,
-          "status": "Enter zone",
-          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
-          "entry": 0.14503,
-          "stop": 0.1284630783050997,
-          "tp1": 0.17816384338980057,
-          "tp2": 0.21129768677960115,
-          "why": {
-            "entry": "today's price, close to its 20-period average, so not chasing",
-            "stop": "below the recent swing low, and at least one normal day's swing away (about 11%)",
-            "tp1": "2\u00d7 the risk (no chart level close enough)",
-            "tp2": "a multiple of the risk (no chart level above; treat as a stretch)"
-          },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.14503 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
+          "price": 0.14257,
+          "rsi": 49.9,
+          "status": "Exit signal",
+          "action": "Uptrend is breaking: price closed below 0.14363 (20-period average) and momentum is fading. If you hold it, this is the time to leave."
         },
-        "scenarios": [
-          {
-            "case": "Bear",
-            "price": 0.1284630783050997,
-            "pct": -11.423099837895812,
-            "mcap": 24380824.54307224,
-            "note": "stop-loss hit"
-          },
-          {
-            "case": "Base",
-            "price": 0.17816384338980057,
-            "pct": 22.846199675791624,
-            "mcap": 33813461.91385552,
-            "note": "first target, if the setup works"
-          },
-          {
-            "case": "Stretch",
-            "price": 0.21129768677960115,
-            "pct": 45.69239935158323,
-            "mcap": 40101886.827711046,
-            "note": "second target, if the trend runs"
-          }
-        ],
+        "scenarios": [],
         "spark": [
-          0.13465,
-          0.1408,
           0.13992,
           0.14185,
           0.14402,
@@ -4177,1435 +5966,24 @@
           0.14723,
           0.1434,
           0.14484,
-          0.14503
+          0.14506,
+          0.14603,
+          0.14257
         ],
         "features": {
-          "potential": 62.2,
+          "potential": 62.1,
           "risk_score": 75,
           "trend": 70.0,
-          "atr_pct": 3.7175125145150814,
+          "atr_pct": 3.6831709185107573,
           "change_7d": 6.3361,
           "change_30d": 22.9526,
           "market_cap": 27525037,
           "watchers": 452,
           "age_days": 71,
-          "volume_surge": 0.5948393935811,
-          "mentions": 0,
-          "narrative_change": 1.4054147816845735,
-          "rsi": 54.8,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "GRVT",
-        "name": "GRVT Token",
-        "narrative": "Decentralized Finance (DeFi)",
-        "market_cap": 14297419,
-        "change_7d": 15.353,
-        "bitget_volume": 164564.69,
-        "trend": 70.0,
-        "age_days": 133,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.2M a day on Bitget, 21% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": false,
-            "detail": "11% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": false,
-            "detail": "fully diluted value 8.7\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on ethereum"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+2% today, +15% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 133 days"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 4.8% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 86% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Most supply unlocked",
-          "Fair valuation",
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 75,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "only 11% of supply unlocked (future selling pressure)"
-        ],
-        "potential": 55.9,
-        "potential_notes": [
-          "Up 15% this week and -38% over 30 days",
-          "Possibly still early: 1,878 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 11% of the way from its all-time low (0.08511) to its high (0.45446)",
-          "New listing: on Bitget for only 133 days"
-        ],
-        "plan": {
-          "price": 0.1253,
-          "rsi": 66.6,
-          "risk_pct": 0.25,
-          "notional": 17.58049762619522,
-          "max_loss": 2.5,
-          "status": "Wait for pullback",
-          "action": "Uptrend, but price is stretched. Set a buy around 0.11759 (its 20-period average) instead of chasing.",
-          "entry": 0.11758891987050736,
-          "stop": 0.10086741938020014,
-          "tp1": 0.15103192085112183,
-          "tp2": 0.2037,
-          "why": {
-            "entry": "its 20-period average, where pullbacks in this uptrend have been bought",
-            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 14%)",
-            "tp1": "2\u00d7 the risk (no chart level close enough)",
-            "tp2": "this month's high"
-          },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.11759 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
-        },
-        "scenarios": [
-          {
-            "case": "Bear",
-            "price": 0.10086741938020014,
-            "pct": -14.220302821661656,
-            "mcap": 11509527.201336326,
-            "note": "stop-loss hit"
-          },
-          {
-            "case": "Base",
-            "price": 0.15103192085112183,
-            "pct": 28.440605643323337,
-            "mcap": 17233572.663873307,
-            "note": "first target, if the setup works"
-          },
-          {
-            "case": "Stretch",
-            "price": 0.2037,
-            "pct": 73.2306072921844,
-            "mcap": 23243290.10614525,
-            "note": "second target, if the trend runs"
-          }
-        ],
-        "spark": [
-          0.1079,
-          0.1077,
-          0.1058,
-          0.1016,
-          0.1054,
-          0.1036,
-          0.1045,
-          0.1037,
-          0.1033,
-          0.1003,
-          0.1055,
-          0.1044,
-          0.0926,
-          0.0925,
-          0.0929,
-          0.0928,
-          0.0942,
-          0.0934,
-          0.0949,
-          0.0964,
-          0.0958,
-          0.1006,
-          0.0991,
-          0.0982,
-          0.0987,
-          0.1003,
-          0.1049,
-          0.1103,
-          0.1122,
-          0.1187,
-          0.1184,
-          0.1228,
-          0.1277,
-          0.1283,
-          0.1207,
-          0.1215,
-          0.1245,
-          0.1236,
-          0.1232,
-          0.1224,
-          0.1243,
-          0.1253
-        ],
-        "features": {
-          "potential": 55.9,
-          "risk_score": 75,
-          "trend": 70.0,
-          "atr_pct": 4.835602046034953,
-          "change_7d": 15.353,
-          "change_30d": -38.2014,
-          "market_cap": 14297419,
-          "watchers": 1878,
-          "age_days": 133,
-          "volume_surge": 0.35794043336937725,
-          "mentions": 0,
-          "narrative_change": 1.4054147816845735,
-          "rsi": 66.6,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "AXIS",
-        "name": "Axis Robotics",
-        "narrative": "Artificial Intelligence (AI)",
-        "market_cap": 10750266,
-        "change_7d": -8.0223,
-        "bitget_volume": 220509.92,
-        "trend": 45.0,
-        "age_days": 50,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.2M a day on Bitget, 301% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": false,
-            "detail": "16% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": false,
-            "detail": "fully diluted value 6.1\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on base"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+15% today, -8% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 50 days"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 7.5% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 99% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Most supply unlocked",
-          "Fair valuation",
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 85,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (7.5% per 4h candle)",
-          "only 16% of supply unlocked (future selling pressure)",
-          "upgradeable contract"
-        ],
-        "potential": 55.7,
-        "potential_notes": [
-          "Trading volume has risen steadily to 2.4\u00d7 normal over the past day",
-          "Possibly still early: 946 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 5% of the way from its all-time low (0.04842) to its high (0.37018)",
-          "New listing: on Bitget for only 50 days"
-        ],
-        "plan": {
-          "price": 0.06447,
-          "rsi": 57.6,
-          "risk_pct": 0.25,
-          "notional": 13.76390110290088,
-          "max_loss": 2.5,
-          "status": "Watch for breakout",
-          "action": "Not trending yet. Buy only if a 4h candle closes above 0.07301 (the recent high) on rising volume.",
-          "entry": 0.07337505,
-          "stop": 0.06004760572176854,
-          "tp1": 0.10002993855646292,
-          "tp2": 0.11511,
-          "why": {
-            "entry": "just above the recent high; only on a 4h close above it",
-            "stop": "2.5\u00d7 the average 4h move below entry, and at least one normal day's swing away (about 18%)",
-            "tp1": "2\u00d7 the risk (no chart level close enough)",
-            "tp2": "this month's high"
-          },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.07338 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
-        },
-        "scenarios": [
-          {
-            "case": "Bear",
-            "price": 0.06004760572176854,
-            "pct": -18.163455123003615,
-            "mcap": 10012839.059595684,
-            "note": "stop-loss hit"
-          },
-          {
-            "case": "Base",
-            "price": 0.10002993855646292,
-            "pct": 36.32691024600723,
-            "mcap": 16679827.011720683,
-            "note": "first target, if the setup works"
-          },
-          {
-            "case": "Stretch",
-            "price": 0.11511,
-            "pct": 56.8789390944197,
-            "mcap": 19194402.34620754,
-            "note": "second target, if the trend runs"
-          }
-        ],
-        "spark": [
-          0.06936,
-          0.07415,
-          0.07174,
-          0.07027,
-          0.07167,
-          0.06622,
-          0.06874,
-          0.06865,
-          0.06628,
-          0.06586,
-          0.06628,
-          0.0651,
-          0.05502,
-          0.05308,
-          0.05295,
-          0.05168,
-          0.05032,
-          0.05022,
-          0.05382,
-          0.0531,
-          0.05245,
-          0.05414,
-          0.05606,
-          0.05541,
-          0.05571,
-          0.0547,
-          0.0546,
-          0.05348,
-          0.05418,
-          0.05343,
-          0.0535,
-          0.0566,
-          0.06157,
-          0.0579,
-          0.05517,
-          0.05611,
-          0.05853,
-          0.06831,
-          0.06626,
-          0.06662,
-          0.06321,
-          0.06447
-        ],
-        "features": {
-          "potential": 55.7,
-          "risk_score": 85,
-          "trend": 45.0,
-          "atr_pct": 7.503090879346776,
-          "change_7d": -8.0223,
-          "change_30d": -42.7059,
-          "market_cap": 10750266,
-          "watchers": 946,
-          "age_days": 50,
-          "volume_surge": 2.4148490655719477,
-          "mentions": 0,
-          "narrative_change": -1.9839514583320894,
-          "rsi": 57.6,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "MUBARAK",
-        "name": "Mubarak",
-        "narrative": "Meme",
-        "market_cap": 26610229,
-        "change_7d": 12.4848,
-        "bitget_volume": 63446.55,
-        "trend": 70.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.1M a day on Bitget, 27% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": true,
-            "detail": "100% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": true,
-            "detail": "fully diluted value 1.0\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on binance smart chain"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+1% today, +12% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 5.2% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 85% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": false,
-            "detail": "meme coin: nothing behind it but attention"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Spread across many holders",
-          "Real product"
-        ],
-        "unknown_checks": [],
-        "risk_score": 75,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (5.2% per 4h candle)"
-        ],
-        "potential": 50.5,
-        "potential_notes": [
-          "Up 12% this week and -33% over 30 days",
-          "Possibly still early: 3,803 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 9% of the way from its all-time low (0.009219) to its high (0.21123)"
-        ],
-        "plan": {
-          "price": 0.02651,
-          "rsi": 57.4,
-          "risk_pct": 0.25,
-          "notional": 21.055658570943915,
-          "max_loss": 2.5,
-          "status": "Enter zone",
-          "action": "Uptrend confirmed and not overextended. A good time to position, at today's price.",
-          "entry": 0.02651,
-          "stop": 0.023362390070028147,
-          "tp1": 0.0328052198599437,
-          "tp2": 0.03956,
-          "why": {
-            "entry": "today's price, close to its 20-period average, so not chasing",
-            "stop": "below the recent swing low, and at least one normal day's swing away (about 12%)",
-            "tp1": "2\u00d7 the risk (no chart level close enough)",
-            "tp2": "this month's high"
-          },
-          "exit_rule": "Sell half at target 1 and move the stop to 0.02651 (breakeven). Exit the rest at target 2, on a 4h close below the 20-period average, or after 10 days if it hasn't moved."
-        },
-        "scenarios": [
-          {
-            "case": "Bear",
-            "price": 0.023362390070028147,
-            "pct": -11.873292832787074,
-            "mcap": 23450718.58735477,
-            "note": "stop-loss hit"
-          },
-          {
-            "case": "Base",
-            "price": 0.0328052198599437,
-            "pct": 23.74658566557415,
-            "mcap": 32929249.825290453,
-            "note": "first target, if the setup works"
-          },
-          {
-            "case": "Stretch",
-            "price": 0.03956,
-            "pct": 49.22670690305544,
-            "mcap": 39709568.43606187,
-            "note": "second target, if the trend runs"
-          }
-        ],
-        "spark": [
-          0.02379,
-          0.02368,
-          0.02273,
-          0.02239,
-          0.02338,
-          0.022,
-          0.02282,
-          0.02307,
-          0.02279,
-          0.02254,
-          0.02297,
-          0.02251,
-          0.02013,
-          0.02038,
-          0.0211,
-          0.02072,
-          0.01942,
-          0.01996,
-          0.02053,
-          0.02094,
-          0.02144,
-          0.02261,
-          0.02457,
-          0.02407,
-          0.02411,
-          0.02659,
-          0.0284,
-          0.02744,
-          0.02738,
-          0.02672,
-          0.02709,
-          0.02627,
-          0.02553,
-          0.02458,
-          0.02391,
-          0.026,
-          0.02508,
-          0.02459,
-          0.02516,
-          0.02587,
-          0.02702,
-          0.02651
-        ],
-        "features": {
-          "potential": 50.5,
-          "risk_score": 75,
-          "trend": 70.0,
-          "atr_pct": 5.1575224235340364,
-          "change_7d": 12.4848,
-          "change_30d": -32.7611,
-          "market_cap": 26610229,
-          "watchers": 3803,
-          "age_days": 300,
-          "volume_surge": 0.4656035654034511,
-          "mentions": 0,
-          "narrative_change": -1.768143327152941,
-          "rsi": 57.4,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "SOMI",
-        "name": "Somnia",
-        "narrative": "Smart Contract Platform",
-        "market_cap": 27329552,
-        "change_7d": 47.9079,
-        "bitget_volume": 455959.15,
-        "trend": 100.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": true,
-            "detail": "$0.5M a day on Bitget, 36% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": false,
-            "detail": "16% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": false,
-            "detail": "fully diluted value 6.2\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "native coin of its own blockchain (no token contract to exploit)"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+15% today, +48% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 5.6% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": null,
-            "detail": "holder data not available"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Most supply unlocked",
-          "Fair valuation"
-        ],
-        "unknown_checks": [
-          "Spread across many holders"
-        ],
-        "risk_score": 90,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (5.6% per 4h candle)",
-          "only 16% of supply unlocked (future selling pressure)",
-          "over 90% below its all-time high"
-        ],
-        "potential": 70.5,
-        "potential_notes": [
-          "Up 48% this week and -1% over 30 days",
-          "Its sector (Smart Contract Platform) is rising today (+3.7%)",
-          "Possibly still early: 6,991 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 5% of the way from its all-time low (0.08197) to its high (1.84)"
-        ],
-        "plan": {
-          "price": 0.1718,
-          "rsi": 80.5,
-          "status": "Take profit",
-          "action": "Overheated (RSI 80). If you hold it, sell some now. Don't buy; wait for a pullback towards 0.14491."
-        },
-        "scenarios": [],
-        "spark": [
-          0.1121,
-          0.1123,
-          0.1087,
-          0.1135,
-          0.1219,
-          0.1153,
-          0.1189,
-          0.1205,
-          0.1223,
-          0.1194,
-          0.1208,
-          0.1192,
-          0.125,
-          0.1144,
-          0.1133,
-          0.1115,
-          0.1134,
-          0.1166,
-          0.1206,
-          0.1182,
-          0.1216,
-          0.1267,
-          0.1302,
-          0.1283,
-          0.1302,
-          0.1316,
-          0.1379,
-          0.1402,
-          0.1427,
-          0.1407,
-          0.1412,
-          0.1464,
-          0.1501,
-          0.1525,
-          0.1442,
-          0.1484,
-          0.1495,
-          0.1486,
-          0.1496,
-          0.151,
-          0.1518,
-          0.1718
-        ],
-        "features": {
-          "potential": 70.5,
-          "risk_score": 90,
-          "trend": 100.0,
-          "atr_pct": 5.565927998318066,
-          "change_7d": 47.9079,
-          "change_30d": -0.6452,
-          "market_cap": 27329552,
-          "watchers": 6991,
-          "age_days": 300,
-          "volume_surge": 0.7653377016556873,
-          "mentions": 0,
-          "narrative_change": 3.7117341702809954,
-          "rsi": 80.5,
-          "unknown_checks": 1
-        }
-      },
-      {
-        "symbol": "BANANAS31",
-        "name": "Banana For Scale",
-        "narrative": "Meme",
-        "market_cap": 53329164,
-        "change_7d": 12.5024,
-        "bitget_volume": 158074.89,
-        "trend": 100.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.2M a day on Bitget, 16% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": true,
-            "detail": "100% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": true,
-            "detail": "fully diluted value 1.0\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on binance smart chain"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+18% today, +13% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 3.3% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": true,
-            "detail": "top 10 private wallets hold 26% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": false,
-            "detail": "meme coin: nothing behind it but attention"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Real product"
-        ],
-        "unknown_checks": [],
-        "risk_score": 60,
-        "risk_rating": "High",
-        "risk_notes": [
-          "small market cap (under $200M)",
-          "thin Bitget volume (under $2M a day)",
-          "over 90% below its all-time high"
-        ],
-        "potential": 69.4,
-        "potential_notes": [
-          "Up 13% this week and -7% over 30 days",
-          "Trading volume has risen steadily to 1.9\u00d7 normal over the past day",
-          "Possibly still early: 3,136 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 8% of the way from its all-time low (0.0007234) to its high (0.05774)"
-        ],
-        "plan": {
-          "price": 0.005352,
-          "rsi": 82.0,
-          "status": "Take profit",
-          "action": "Overheated (RSI 82). If you hold it, sell some now. Don't buy; wait for a pullback towards 0.004555."
-        },
-        "scenarios": [],
-        "spark": [
-          0.004772,
-          0.00484,
-          0.004697,
-          0.004515,
-          0.004643,
-          0.004444,
-          0.004583,
-          0.004547,
-          0.004437,
-          0.004413,
-          0.004399,
-          0.004405,
-          0.003928,
-          0.003933,
-          0.004102,
-          0.003955,
-          0.003782,
-          0.003874,
-          0.003892,
-          0.004017,
-          0.004022,
-          0.004058,
-          0.004177,
-          0.004228,
-          0.004199,
-          0.00421,
-          0.004235,
-          0.004183,
-          0.004185,
-          0.004167,
-          0.004192,
-          0.00426,
-          0.004361,
-          0.004464,
-          0.004373,
-          0.004499,
-          0.004488,
-          0.004566,
-          0.004666,
-          0.004773,
-          0.005207,
-          0.005352
-        ],
-        "features": {
-          "potential": 69.4,
-          "risk_score": 60,
-          "trend": 100.0,
-          "atr_pct": 3.3249775828485775,
-          "change_7d": 12.5024,
-          "change_30d": -7.4043,
-          "market_cap": 53329164,
-          "watchers": 3136,
-          "age_days": 300,
-          "volume_surge": 1.9096557896597752,
-          "mentions": 0,
-          "narrative_change": -1.768143327152941,
-          "rsi": 82.0,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "O",
-        "name": "o1.exchange",
-        "narrative": "Decentralized Exchange (DEX)",
-        "market_cap": 131856945,
-        "change_7d": 51.9802,
-        "bitget_volume": 298030.8,
-        "trend": 100.0,
-        "age_days": 176,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.3M a day on Bitget, 2% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": false,
-            "detail": "16% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": false,
-            "detail": "fully diluted value 6.3\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on base"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "-7% today, +52% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 176 days"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 6.7% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 96% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Most supply unlocked",
-          "Fair valuation",
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 75,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "small market cap (under $200M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (6.7% per 4h candle)",
-          "only 16% of supply unlocked (future selling pressure)"
-        ],
-        "potential": 61.4,
-        "potential_notes": [
-          "Up 52% this week and +82% over 30 days",
-          "Its sector (Decentralized Exchange (DEX)) is rising today (+3.2%)",
-          "Price is 55% of the way from its all-time low (0.33476) to its high (1.23)",
-          "New listing: on Bitget for only 176 days"
-        ],
-        "plan": {
-          "price": 0.82107,
-          "rsi": 48.5,
-          "status": "Exit signal",
-          "action": "Uptrend is breaking: price closed below 0.84471 (20-period average) and momentum is fading. If you hold it, this is the time to leave."
-        },
-        "scenarios": [],
-        "spark": [
-          0.54919,
-          0.54074,
-          0.54489,
-          0.50933,
-          0.55435,
-          0.56329,
-          0.594,
-          0.59504,
-          0.64307,
-          0.63932,
-          0.64366,
-          0.62175,
-          0.58271,
-          0.76016,
-          0.83471,
-          0.84498,
-          0.96174,
-          0.94185,
-          0.92768,
-          0.89858,
-          0.85572,
-          0.85321,
-          0.871,
-          0.84045,
-          0.85297,
-          0.85558,
-          0.83419,
-          0.84463,
-          0.90434,
-          0.87903,
-          0.85774,
-          0.86966,
-          0.85236,
-          0.8514,
-          0.87597,
-          0.88668,
-          0.85551,
-          0.85083,
-          0.86014,
-          0.87465,
-          0.84731,
-          0.82107
-        ],
-        "features": {
-          "potential": 61.4,
-          "risk_score": 75,
-          "trend": 100.0,
-          "atr_pct": 6.748031321450799,
-          "change_7d": 51.9802,
-          "change_30d": 82.0807,
-          "market_cap": 131856945,
-          "watchers": 914,
-          "age_days": 176,
-          "volume_surge": 0.2600593420456187,
-          "mentions": 0,
-          "narrative_change": 3.215830308897568,
-          "rsi": 48.5,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "NMR",
-        "name": "Numeraire",
-        "narrative": "Decentralized Finance (DeFi)",
-        "market_cap": 50181237,
-        "change_7d": -2.9907,
-        "bitget_volume": 160659.65,
-        "trend": 70.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.2M a day on Bitget, 48% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": true,
-            "detail": "66% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": true,
-            "detail": "fully diluted value 1.5\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on ethereum"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "-6% today, -3% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 7.6% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 58% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 70,
-        "risk_rating": "High",
-        "risk_notes": [
-          "small market cap (under $200M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (7.6% per 4h candle)",
-          "over 90% below its all-time high"
-        ],
-        "potential": 48.3,
-        "potential_notes": [
-          "Trading volume has risen steadily to 1.6\u00d7 normal over the past day",
-          "Price is 5% of the way from its all-time low (2.06) to its high (93.15)"
-        ],
-        "plan": {
-          "price": 6.896,
-          "rsi": 49.9,
-          "status": "Exit signal",
-          "action": "Uptrend is breaking: price closed below 6.98 (20-period average) and momentum is fading. If you hold it, this is the time to leave."
-        },
-        "scenarios": [],
-        "spark": [
-          7.007,
-          7.097,
-          6.893,
-          6.782,
-          7.057,
-          6.934,
-          7.103,
-          6.965,
-          6.831,
-          6.793,
-          6.756,
-          6.664,
-          5.941,
-          6.006,
-          6.034,
-          5.821,
-          5.537,
-          5.7,
-          5.86,
-          5.922,
-          5.888,
-          6.012,
-          6.174,
-          6.11,
-          6.135,
-          6.187,
-          6.358,
-          6.336,
-          6.354,
-          6.26,
-          6.259,
-          6.524,
-          7.676,
-          7.959,
-          7.394,
-          7.318,
-          7.459,
-          7.888,
-          7.76,
-          7.117,
-          7.065,
-          6.896
-        ],
-        "features": {
-          "potential": 48.3,
-          "risk_score": 70,
-          "trend": 70.0,
-          "atr_pct": 7.56361790459071,
-          "change_7d": -2.9907,
-          "change_30d": -24.4112,
-          "market_cap": 50181237,
-          "watchers": 33608,
-          "age_days": 300,
-          "volume_surge": 1.613256561723898,
+          "volume_surge": 0.58539529654443,
           "mentions": 0,
           "narrative_change": 1.4054147816845735,
           "rsi": 49.9,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "ALLO",
-        "name": "Allora",
-        "narrative": "Artificial Intelligence (AI)",
-        "market_cap": 73179231,
-        "change_7d": 63.1455,
-        "bitget_volume": 531190.3,
-        "trend": 100.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": true,
-            "detail": "$0.5M a day on Bitget, 112% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": true,
-            "detail": "44% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": true,
-            "detail": "fully diluted value 1.8\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on ethereum"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+58% today, +63% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 5.3% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 93% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 65,
-        "risk_rating": "High",
-        "risk_notes": [
-          "small market cap (under $200M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (5.3% per 4h candle)",
-          "upgradeable contract"
-        ],
-        "potential": 47.7,
-        "potential_notes": [
-          "Up 63% this week and +27% over 30 days",
-          "Today is a spike (+56% in 24h, volume 13\u00d7 normal), not steady buying. Spikes often give part of it back",
-          "Price is 8% of the way from its all-time low (0.04769) to its high (1.60)"
-        ],
-        "plan": {
-          "price": 0.1657,
-          "rsi": 89.4,
-          "status": "Take profit",
-          "action": "Overheated (RSI 89). If you hold it, sell some now. Don't buy; wait for a pullback towards 0.11439."
-        },
-        "scenarios": [],
-        "spark": [
-          0.1176,
-          0.1207,
-          0.118,
-          0.122,
-          0.1368,
-          0.1212,
-          0.1224,
-          0.1214,
-          0.1213,
-          0.123,
-          0.118,
-          0.1135,
-          0.0997,
-          0.1006,
-          0.0992,
-          0.0947,
-          0.0892,
-          0.0883,
-          0.0909,
-          0.0905,
-          0.0901,
-          0.0929,
-          0.0954,
-          0.0952,
-          0.0972,
-          0.0997,
-          0.0983,
-          0.0978,
-          0.0987,
-          0.0997,
-          0.1009,
-          0.1037,
-          0.1051,
-          0.1055,
-          0.1045,
-          0.1062,
-          0.1077,
-          0.1098,
-          0.111,
-          0.118,
-          0.1436,
-          0.1657
-        ],
-        "features": {
-          "potential": 47.7,
-          "risk_score": 65,
-          "trend": 100.0,
-          "atr_pct": 5.284068714363902,
-          "change_7d": 63.1455,
-          "change_30d": 26.9963,
-          "market_cap": 73179231,
-          "watchers": 3690,
-          "age_days": 300,
-          "volume_surge": 13.354043694134578,
-          "mentions": 0,
-          "narrative_change": -1.9839514583320894,
-          "rsi": 89.4,
-          "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "RIF",
-        "name": "Rootstock Infrastructure Framework",
-        "narrative": "Other",
-        "market_cap": 37989223,
-        "change_7d": 13.5132,
-        "bitget_volume": 26091.64,
-        "trend": 70.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.0M a day on Bitget, 21% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": true,
-            "detail": "100% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": true,
-            "detail": "fully diluted value 1.0\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": true,
-            "detail": "contract scanned clean on ethereum"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+12% today, +14% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 2.7% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": false,
-            "detail": "top 10 private wallets hold 100% of supply"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Spread across many holders"
-        ],
-        "unknown_checks": [],
-        "risk_score": 70,
-        "risk_rating": "High",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "over 90% below its all-time high"
-        ],
-        "potential": 46.1,
-        "potential_notes": [
-          "Up 14% this week and -34% over 30 days",
-          "Price is 6% of the way from its all-time low (0.009147) to its high (0.45594)"
-        ],
-        "plan": {
-          "price": 0.03815,
-          "rsi": 81.1,
-          "status": "Take profit",
-          "action": "Overheated (RSI 81). If you hold it, sell some now. Don't buy; wait for a pullback towards 0.03405."
-        },
-        "scenarios": [],
-        "spark": [
-          0.03302,
-          0.03315,
-          0.03195,
-          0.03082,
-          0.03188,
-          0.0313,
-          0.03182,
-          0.03243,
-          0.03245,
-          0.03262,
-          0.03245,
-          0.0328,
-          0.02858,
-          0.02954,
-          0.03047,
-          0.0299,
-          0.02877,
-          0.02941,
-          0.03023,
-          0.03019,
-          0.02997,
-          0.02981,
-          0.03037,
-          0.03021,
-          0.03037,
-          0.03125,
-          0.03164,
-          0.03253,
-          0.0324,
-          0.03248,
-          0.03237,
-          0.03291,
-          0.0334,
-          0.03367,
-          0.0336,
-          0.03381,
-          0.03406,
-          0.03435,
-          0.03635,
-          0.03637,
-          0.03699,
-          0.03815
-        ],
-        "features": {
-          "potential": 46.1,
-          "risk_score": 70,
-          "trend": 70.0,
-          "atr_pct": 2.7195349429737017,
-          "change_7d": 13.5132,
-          "change_30d": -34.1803,
-          "market_cap": 37989223,
-          "watchers": 9470,
-          "age_days": 300,
-          "volume_surge": 1.3335194920723747,
-          "mentions": 0,
-          "narrative_change": null,
-          "rsi": 81.1,
           "unknown_checks": 0
         }
       },
@@ -5615,7 +5993,7 @@
         "narrative": "Artificial Intelligence (AI)",
         "market_cap": 18184429,
         "change_7d": -11.1033,
-        "bitget_volume": 93094.6,
+        "bitget_volume": 109252.79,
         "trend": 0.0,
         "age_days": 55,
         "safety": [
@@ -5652,7 +6030,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 2.8% per 4h candle on average"
+            "detail": "moves 2.7% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -5680,22 +6058,20 @@
           "thin Bitget volume (under $2M a day)",
           "only 13% of supply unlocked (future selling pressure)"
         ],
-        "potential": 38.6,
+        "potential": 39.4,
         "potential_notes": [
           "Possibly still early: 368 CoinGecko watchers and no big run yet (a hint, not proof)",
           "Price is 27% of the way from its all-time low (0.07326) to its high (0.31823)",
           "New listing: on Bitget for only 55 days"
         ],
         "plan": {
-          "price": 0.13957,
-          "rsi": 38.9,
+          "price": 0.14358,
+          "rsi": 47.4,
           "status": "Avoid",
-          "action": "In a downtrend. Wait until a 4h candle closes above 0.14712 (its 50-period average) before considering it."
+          "action": "In a downtrend. Wait until a 4h candle closes above 0.14679 (its 50-period average) before considering it."
         },
         "scenarios": [],
         "spark": [
-          0.15662,
-          0.15702,
           0.15757,
           0.15275,
           0.15389,
@@ -5735,22 +6111,24 @@
           0.14481,
           0.14316,
           0.14421,
-          0.13957
+          0.1399,
+          0.14186,
+          0.14358
         ],
         "features": {
-          "potential": 38.6,
+          "potential": 39.4,
           "risk_score": 75,
           "trend": 0.0,
-          "atr_pct": 2.8057435121466594,
+          "atr_pct": 2.6717663998129035,
           "change_7d": -11.1033,
           "change_30d": -14.5116,
           "market_cap": 18184429,
           "watchers": 368,
           "age_days": 55,
-          "volume_surge": 0.7134029553192079,
+          "volume_surge": 0.8343204117442269,
           "mentions": 0,
           "narrative_change": -1.9839514583320894,
-          "rsi": 38.9,
+          "rsi": 47.4,
           "unknown_checks": 0
         }
       },
@@ -5760,7 +6138,7 @@
         "narrative": "Decentralized Exchange (DEX)",
         "market_cap": 192524062,
         "change_7d": -39.0452,
-        "bitget_volume": 647406.75,
+        "bitget_volume": 565983.47,
         "trend": 0.0,
         "age_days": 300,
         "safety": [
@@ -5797,7 +6175,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 10.2% per 4h candle on average"
+            "detail": "moves 9.8% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -5820,27 +6198,25 @@
         "risk_notes": [
           "small market cap (under $200M)",
           "thin Bitget volume (under $2M a day)",
-          "very volatile (10.2% per 4h candle)",
+          "very volatile (9.8% per 4h candle)",
           "only 37% of supply unlocked (future selling pressure)",
           "over 90% below its all-time high"
         ],
         "potential": 34.7,
         "potential_notes": [
-          "Trading volume has risen steadily to 2.8\u00d7 normal over the past day",
+          "Trading volume has risen steadily to 2.0\u00d7 normal over the past day",
           "Its sector (Decentralized Exchange (DEX)) is rising today (+3.2%)",
           "Possibly still early: 3,571 CoinGecko watchers and no big run yet (a hint, not proof)",
           "Price is 1% of the way from its all-time low (0.04551) to its high (0.77081)"
         ],
         "plan": {
-          "price": 0.05156,
-          "rsi": 36.9,
+          "price": 0.05053,
+          "rsi": 36.6,
           "status": "Avoid",
-          "action": "In a downtrend. Wait until a 4h candle closes above 0.06961 (its 50-period average) before considering it."
+          "action": "In a downtrend. Wait until a 4h candle closes above 0.06824 (its 50-period average) before considering it."
         },
         "scenarios": [],
         "spark": [
-          0.082,
-          0.08029,
           0.08374,
           0.08633,
           0.08449,
@@ -5880,22 +6256,24 @@
           0.06129,
           0.06149,
           0.05461,
-          0.05156
+          0.05175,
+          0.05289,
+          0.05053
         ],
         "features": {
           "potential": 34.7,
           "risk_score": 90,
           "trend": 0.0,
-          "atr_pct": 10.217835141492152,
+          "atr_pct": 9.757442011353108,
           "change_7d": -39.0452,
           "change_30d": -40.0843,
           "market_cap": 192524062,
           "watchers": 3571,
           "age_days": 300,
-          "volume_surge": 2.829868767420244,
+          "volume_surge": 2.042314908189544,
           "mentions": 0,
           "narrative_change": 3.215830308897568,
-          "rsi": 36.9,
+          "rsi": 36.6,
           "unknown_checks": 0
         }
       },
@@ -5905,7 +6283,7 @@
         "narrative": "DePIN",
         "market_cap": 10828342,
         "change_7d": -39.0964,
-        "bitget_volume": 934537.5,
+        "bitget_volume": 907044.1,
         "trend": 0.0,
         "age_days": 300,
         "safety": [
@@ -5942,7 +6320,7 @@
           {
             "name": "Volatility under control",
             "ok": true,
-            "detail": "moves 8.8% per 4h candle on average"
+            "detail": "moves 9.2% per 4h candle on average"
           },
           {
             "name": "Spread across many holders",
@@ -5967,7 +6345,7 @@
         "risk_notes": [
           "very small market cap (under $50M)",
           "thin Bitget volume (under $2M a day)",
-          "very volatile (8.8% per 4h candle)",
+          "very volatile (9.2% per 4h candle)",
           "only 23% of supply unlocked (future selling pressure)",
           "over 90% below its all-time high",
           "upgradeable contract"
@@ -5978,15 +6356,13 @@
           "Price is 2% of the way from its all-time low (0.0006164) to its high (0.01853)"
         ],
         "plan": {
-          "price": 0.000942,
-          "rsi": 53.1,
+          "price": 0.000872,
+          "rsi": 46.2,
           "status": "Avoid",
-          "action": "In a downtrend. Wait until a 4h candle closes above 0.001043 (its 50-period average) before considering it."
+          "action": "In a downtrend. Wait until a 4h candle closes above 0.001031 (its 50-period average) before considering it."
         },
         "scenarios": [],
         "spark": [
-          0.001434,
-          0.001461,
           0.001445,
           0.001445,
           0.001525,
@@ -6026,22 +6402,24 @@
           0.000896,
           0.000859,
           0.000847,
-          0.000942
+          0.000942,
+          0.000898,
+          0.000872
         ],
         "features": {
           "potential": 29.0,
           "risk_score": 100,
           "trend": 0.0,
-          "atr_pct": 8.8346669132743,
+          "atr_pct": 9.20922769849284,
           "change_7d": -39.0964,
           "change_30d": -91.7366,
           "market_cap": 10828342,
           "watchers": 2504,
           "age_days": 300,
-          "volume_surge": 0.40145995781720906,
+          "volume_surge": 0.3773029605577773,
           "mentions": 0,
           "narrative_change": 0.006382204186368236,
-          "rsi": 53.1,
+          "rsi": 46.2,
           "unknown_checks": 0
         }
       },
@@ -6051,7 +6429,7 @@
         "narrative": "Decentralized Finance (DeFi)",
         "market_cap": 10584232,
         "change_7d": -12.8176,
-        "bitget_volume": 6601.65,
+        "bitget_volume": 7062.29,
         "trend": 0.0,
         "age_days": 300,
         "safety": [
@@ -6121,15 +6499,13 @@
           "Price is 1% of the way from its all-time low (0.03046) to its high (0.47320)"
         ],
         "plan": {
-          "price": 0.03651,
-          "rsi": 50.4,
+          "price": 0.03638,
+          "rsi": 49.1,
           "status": "Avoid",
-          "action": "In a downtrend. Wait until a 4h candle closes above 0.03720 (its 50-period average) before considering it."
+          "action": "In a downtrend. Wait until a 4h candle closes above 0.03716 (its 50-period average) before considering it."
         },
         "scenarios": [],
         "spark": [
-          0.04184,
-          0.04204,
           0.0409,
           0.04064,
           0.04151,
@@ -6169,172 +6545,25 @@
           0.03711,
           0.03691,
           0.03692,
-          0.03651
+          0.03651,
+          0.03692,
+          0.03638
         ],
         "features": {
           "potential": 23.5,
           "risk_score": 80,
           "trend": 0.0,
-          "atr_pct": 2.2062857332361903,
+          "atr_pct": 2.172252487865992,
           "change_7d": -12.8176,
           "change_30d": -16.6682,
           "market_cap": 10584232,
           "watchers": 58514,
           "age_days": 300,
-          "volume_surge": 0.2878466924148253,
+          "volume_surge": 0.30271939931138847,
           "mentions": 0,
           "narrative_change": 1.4054147816845735,
-          "rsi": 50.4,
+          "rsi": 49.1,
           "unknown_checks": 0
-        }
-      },
-      {
-        "symbol": "INIT",
-        "name": "Initia",
-        "narrative": "Infrastructure",
-        "market_cap": 35158402,
-        "change_7d": 63.4867,
-        "bitget_volume": 125306.85,
-        "trend": 100.0,
-        "age_days": 300,
-        "safety": [
-          {
-            "name": "Real trading volume",
-            "ok": false,
-            "detail": "$0.1M a day on Bitget, 114% of its value traded daily"
-          },
-          {
-            "name": "Most supply unlocked",
-            "ok": false,
-            "detail": "22% of supply in circulation"
-          },
-          {
-            "name": "Fair valuation",
-            "ok": false,
-            "detail": "fully diluted value 4.5\u00d7 market cap"
-          },
-          {
-            "name": "Contract safe",
-            "ok": null,
-            "detail": "contract on initia, which the free scanner doesn't cover"
-          },
-          {
-            "name": "Not a pump-and-dump",
-            "ok": true,
-            "detail": "+12% today, +63% this week"
-          },
-          {
-            "name": "Enough trading history",
-            "ok": true,
-            "detail": "trading on Bitget for 300 days+"
-          },
-          {
-            "name": "Volatility under control",
-            "ok": true,
-            "detail": "moves 6.7% per 4h candle on average"
-          },
-          {
-            "name": "Spread across many holders",
-            "ok": null,
-            "detail": "holder data not available"
-          },
-          {
-            "name": "Real product",
-            "ok": true,
-            "detail": "has a website"
-          }
-        ],
-        "safe": false,
-        "failed_checks": [
-          "Real trading volume",
-          "Most supply unlocked",
-          "Fair valuation"
-        ],
-        "unknown_checks": [
-          "Contract safe",
-          "Spread across many holders"
-        ],
-        "risk_score": 85,
-        "risk_rating": "Very high",
-        "risk_notes": [
-          "very small market cap (under $50M)",
-          "thin Bitget volume (under $2M a day)",
-          "volatile (6.7% per 4h candle)",
-          "only 22% of supply unlocked (future selling pressure)"
-        ],
-        "potential": 76.2,
-        "potential_notes": [
-          "Up 63% this week and +14% over 30 days",
-          "Trading volume has risen steadily to 2.2\u00d7 normal over the past day",
-          "Possibly still early: 5,413 CoinGecko watchers and no big run yet (a hint, not proof)",
-          "Price is 8% of the way from its all-time low (0.04739) to its high (1.42)"
-        ],
-        "plan": {
-          "price": 0.15569,
-          "rsi": 78.3,
-          "status": "Take profit",
-          "action": "Overheated (RSI 78). If you hold it, sell some now. Don't buy; wait for a pullback towards 0.13116."
-        },
-        "scenarios": [],
-        "spark": [
-          0.09561,
-          0.09662,
-          0.09707,
-          0.0991,
-          0.10211,
-          0.10236,
-          0.11593,
-          0.11269,
-          0.10951,
-          0.11633,
-          0.11412,
-          0.11344,
-          0.10738,
-          0.10992,
-          0.10935,
-          0.10855,
-          0.10176,
-          0.10287,
-          0.10726,
-          0.10852,
-          0.10832,
-          0.10625,
-          0.10923,
-          0.10674,
-          0.1086,
-          0.10943,
-          0.10798,
-          0.11116,
-          0.11464,
-          0.11449,
-          0.11784,
-          0.12167,
-          0.12128,
-          0.13732,
-          0.1412,
-          0.13814,
-          0.13945,
-          0.1404,
-          0.13478,
-          0.14594,
-          0.15418,
-          0.15569
-        ],
-        "features": {
-          "potential": 76.2,
-          "risk_score": 85,
-          "trend": 100.0,
-          "atr_pct": 6.707796207568547,
-          "change_7d": 63.4867,
-          "change_30d": 13.9892,
-          "market_cap": 35158402,
-          "watchers": 5413,
-          "age_days": 300,
-          "volume_surge": 2.210334351314383,
-          "mentions": 0,
-          "narrative_change": -1.159497741410375,
-          "rsi": 78.3,
-          "unknown_checks": 2
         }
       }
     ],
