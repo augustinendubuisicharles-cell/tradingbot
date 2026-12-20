@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:07:54.847128+00:00",
+  "generated_at": "2026-12-20T07:12:42.059397+00:00",
   "data": "Binance daily prices Aug 2017 to Dec 2026, 0.15% cost per side",
   "periods": [
     {
@@ -23,28 +23,28 @@
         "cagr": 17.0,
         "sharpe": 0.8,
         "max_dd": -22.7,
-        "total": 85.9
+        "total": 86.2
       },
       "btc": {
-        "cagr": 30.6,
-        "sharpe": 0.8,
+        "cagr": 30.0,
+        "sharpe": 0.79,
         "max_dd": -65.4,
-        "total": 186.6
+        "total": 183.3
       }
     },
     {
       "name": "Last 12 months",
       "trend": {
-        "cagr": -4.3,
-        "sharpe": -0.34,
+        "cagr": -3.8,
+        "sharpe": -0.3,
         "max_dd": -8.9,
-        "total": -4.3
+        "total": -3.8
       },
       "btc": {
-        "cagr": -47.2,
-        "sharpe": -1.07,
+        "cagr": -46.6,
+        "sharpe": -1.04,
         "max_dd": -55.6,
-        "total": -47.2
+        "total": -46.6
       }
     }
   ],
@@ -91,15 +91,15 @@
     },
     {
       "year": 2026,
-      "trend": -4.0,
-      "btc": -46.4
+      "trend": -3.8,
+      "btc": -47.0
     }
   ],
-  "trades_per_year": 9.6,
+  "trades_per_year": 9.7,
   "exposure_pct": 27.0,
   "health": {
-    "sharpe_2y": -0.18,
-    "return_2y": -8.5,
+    "sharpe_2y": -0.07,
+    "return_2y": -4.7,
     "status": "weak",
     "rule": "weak when the last 2 years' Sharpe ratio drops below 0"
   }
